@@ -3,11 +3,11 @@
 #
 #   make            regenerate everything that is out of date
 #   make -B         force a full regeneration
-#   make vscode     just one tool (vim, vscode, zed, intellij)
+#   make vscode     just one tool (vim, vscode, zed, intellij, docs)
 #   make dist       regenerate and zip the repo
 #   make clean      delete generated files
 
-TOOLS := vim vscode zed intellij
+TOOLS := vim vscode zed intellij docs
 NAME  := $(notdir $(CURDIR))
 
 .PHONY: all $(TOOLS) clean dist help

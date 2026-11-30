@@ -48,6 +48,7 @@ bottega/
 ├── nvim/colors/bottega.lua               full colorscheme
 ├── nvim/lua/lualine/themes/bottega.lua
 ├── vim/colors/bottega.vim                generated from nvim
+├── vim/autoload/lightline/colorscheme/bottega.vim
 ├── vscode/ zed/ intellij/                generated from nvim
 ├── docs/palette.svg                      the swatch image above, generated
 ├── Makefile, theme.json, tools/          build entry point, theme names, shared helpers

@@ -91,7 +91,46 @@ let g:terminal_ansi_colors = [${ansi.map((x) => `'${x}'`).join(", ")}]
 
 `;
   write(path.join(HERE, "colors", `${theme.base}.vim`), header + lines.join("\n") + "\n" + extras);
+  writeLightline(theme, pal);
   return lines.length;
+}
+
+// ---- lightline colorscheme (autoload/lightline/colorscheme/<name>.vim) ----
+// Lightline needs a legal autoload name, so hyphens become underscores
+// (set g:lightline.colorscheme to that name).
+function writeLightline(theme, pal) {
+  const name = theme.base.replace(/-/g, "_");
+  const e = (fg, bg, attr) => `['${pal[fg]}', '${pal[bg]}', ${toCterm(pal[fg])}, ${toCterm(pal[bg])}${attr ? `, '${attr}'` : ""}]`;
+  const mode = (key, accent) => [
+    `let s:p.${key}.left = [ ${e("bg", accent, "bold")}, ${e("fg_bright", "bg_elevated")} ]`,
+    `let s:p.${key}.middle = [ ${e("fg", "bg_highlight")} ]`,
+    `let s:p.${key}.right = [ ${e("bg", accent, "bold")}, ${e("fg_bright", "bg_elevated")} ]`,
+  ].join("\n");
+  const modes = [["normal", "blue"], ["insert", "green"], ["visual", "magenta"], ["replace", "red"], ["command", "yellow"], ["terminal", "cyan"]];
+  const text = `" ${config.name}${theme.variant ? ` (${theme.variant})` : ""} -- lightline colorscheme
+" GENERATED from nvim/colors/${theme.base}.lua by vim/generate.mjs -- edit that, not this.
+" Use:  let g:lightline = { 'colorscheme': '${name}' }
+" (put it in your vimrc before the theme loads; run :call lightline#colorscheme() to refresh)
+
+let s:p = {'normal': {}, 'insert': {}, 'visual': {}, 'replace': {}, 'command': {}, 'terminal': {}, 'inactive': {}, 'tabline': {}}
+
+${modes.map(([k, a]) => mode(k, a)).join("\n\n")}
+
+let s:p.normal.error = [ ${e("bg", "red", "bold")} ]
+let s:p.normal.warning = [ ${e("bg", "yellow", "bold")} ]
+
+let s:p.inactive.left = [ ${e("fg_dim", "bg_highlight")}, ${e("fg_dim", "bg_highlight")} ]
+let s:p.inactive.middle = [ ${e("fg_dim", "bg_highlight")} ]
+let s:p.inactive.right = [ ${e("fg_dim", "bg_highlight")}, ${e("fg_dim", "bg_highlight")} ]
+
+let s:p.tabline.left = [ ${e("fg_muted", "bg_elevated")} ]
+let s:p.tabline.tabsel = [ ${e("bg", "blue", "bold")} ]
+let s:p.tabline.middle = [ ${e("fg_dim", "bg_highlight")} ]
+let s:p.tabline.right = [ ${e("fg_muted", "bg_elevated")} ]
+
+let g:lightline#colorscheme#${name}#palette = lightline#colorscheme#flatten(s:p)
+`;
+  write(path.join(HERE, "autoload", "lightline", "colorscheme", `${name}.vim`), text);
 }
 
 const file = process.argv[2];

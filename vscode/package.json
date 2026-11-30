@@ -1,0 +1,23 @@
+{
+  "name": "bottega",
+  "displayName": "Bottega",
+  "version": "0.1.0",
+  "description": "Bottega color theme: a Pantone-seeded, OKLCH-tuned dark theme with a deep blue background",
+  "publisher": "bottega",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "license": "MIT",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Bottega",
+        "uiTheme": "vs-dark",
+        "path": "./bottega.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+# Bottega -- single source of truth for all app-specific exports in this
+# repo. Every file under the per-app directories is derived from these
+# values; if the palette ever changes, this is the file to edit first.
+
+meta:
+  method: >
+    The accent ring is seeded from Pantone's 2026 fashion and
+    Color-of-the-Year colors (as published at w3schools.com/colors/colors_2026.asp):
+    one seed per slot, chosen as the closest hue among the more saturated
+    entries (red: Burnt Sienna's hue, orange: Mandarin Orange, yellow: Acacia, green:
+    Shale Green, cyan: Alexandrite, blue: Marina, magenta: Amethyst Orchid).
+    Each seed's hue is then re-expressed in OKLCH at a shared lightness of
+    L=0.78 and chroma C=0.13, with three deliberate exceptions: red is
+    deepened to L=0.68, C=0.17, H=27 (a richer red instead of pink/coral);
+    orange uses C=0.15 at Mandarin Orange's hue (H=41); yellow sits at
+    L=0.84, C=0.15, H=102 (Acacia's own lightness, so it reads as yellow
+    rather than olive). Blue's hue is snapped from Marina's 253 to 252 and
+    kept at the shared lightness. Bright ANSI variants add 0.07 OKLCH
+    lightness (capped at 0.93) at the same chroma and hue. Neutrals are a
+    low-chroma OKLCH ramp (C=0.022) at the background's own hue (244, derived
+    from Pantone's Poseidon), using Meridian's lightness steps. One
+    background: a deep blue, #05111b.
+
+accents:
+  normal:
+    red:          'ef675c'
+    orange:       'ff9369'
+    yellow:       'dece49'
+    green:        '82cd81'
+    cyan:         '18cfdb'
+    blue:         '77bcff'
+    magenta:      'd59ef1'
+  bright:
+    red:          'ff7e71'
+    orange:       'ffa97f'
+    yellow:       'f5e563'
+    green:        '98e497'
+    cyan:         '44e6f2'
+    blue:         '8dd3ff'
+    magenta:      'ecb4ff'
+
+neutrals:
+  bottega:
+    bg:           '05111b'
+    bg_highlight: '162029'
+    bg_elevated:  '29343d'
+    border:       '434e58'
+    fg_dim:       '76828d'
+    fg_muted:     '99a6b1'
+    fg:           'b9c6d2'
+    fg_bright:    'd2e0ec'

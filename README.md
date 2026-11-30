@@ -1,0 +1,43 @@
+# Bottega
+
+A dark color scheme whose accent ring is seeded from Pantone's 2026 colors
+and re-tuned in OKLCH to a shared lightness, on a deep blue background.
+
+See `palette.yml` for the full color spec and the derivation method -- it's
+the single source of truth every file below is generated from.
+
+## Layout
+
+```
+bottega/
+├── palette.yml                         source of truth for every color
+├── ghostty/bottega                copy to ~/.config/ghostty/themes/
+├── fzf/bottega.sh                 source in .zshrc
+├── vivid/bottega.yml              LS_COLORS theme for vivid
+├── btm/bottega.toml               bottom's [colors] section
+├── zsh-syntax-highlighting/bottega.zsh
+├── nvim/colors/bottega.lua        full colorscheme
+├── nvim/lua/lualine/themes/bottega.lua
+├── vim/colors/bottega.vim         generated from nvim
+├── vscode/ zed/ intellij/              generated from nvim by tools/
+├── Makefile, theme.json, tools/        build entry point, theme names, shared helpers
+└── bat/                                not built yet (needs a .tmTheme)
+```
+
+The Neovim theme is the source of truth for the editor files. After editing a
+color in `nvim/colors/`, run `make` to regenerate the rest (Vim, VS Code, Zed,
+IntelliJ). It needs only `make` and Node 18+; there is nothing to install.
+
+```sh
+make            # rebuild whatever is out of date
+make -B         # rebuild everything
+make vscode     # one tool: vim, vscode, zed or intellij
+make dist       # rebuild and zip the repo
+make clean      # delete generated files
+```
+
+Each generated tool has its own `Makefile` and `generate.mjs`; the top-level
+Makefile just calls into them.
+
+Bottega shares its file structure and syntax roles with Meridian, an earlier
+scheme in the same family. Only the colors differ.

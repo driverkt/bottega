@@ -1,0 +1,133 @@
+
+" --- language groups mirroring the Neovim treesitter roles (red keywords:
+"     return/throw/break/new/instanceof) ---
+hi! link javaStatement Exception
+hi! link javaExceptions Exception
+hi! link javaOperator Exception
+hi! link typescriptStatementKeyword Exception
+hi! link typescriptExceptions Exception
+hi! link typescriptOperator Exception
+hi! link javaScriptStatement Exception
+hi! link javaScriptOperator Exception
+
+" --- cross-editor audit: mirror Neovim roles where Vim's syntax groups allow ---
+hi BuiltinType guifg={magenta} ctermfg={magenta_t} gui=italic cterm=italic
+hi SelfRef guifg={red} ctermfg={red_t} gui=italic cterm=italic
+hi RegexStr guifg={red} ctermfg={red_t}
+" built-in/primitive types: magenta italic
+hi! link typescriptPredefinedType BuiltinType
+hi! link javaType BuiltinType
+hi! link goType BuiltinType
+hi! link goFloats BuiltinType
+hi! link goComplexes BuiltinType
+hi! link goSignedInts BuiltinType
+hi! link goUnsignedInts BuiltinType
+hi! link rustType BuiltinType
+" these default-link to rustType; keep them as ordinary types (cyan)
+hi! link rustDeriveTrait Type
+hi! link rustEnum Type
+hi! link rustTrait Type
+hi! link rustStorage StorageClass
+" language constants (nil/null/true/false, Some/None/Ok/Err): magenta
+hi! link javaConstant Boolean
+hi! link goPredefinedIdentifiers Boolean
+hi! link luaConstant Boolean
+hi! link rustEnumVariant Boolean
+" this/self: red italic
+hi! link typescriptIdentifier SelfRef
+hi! link javaTypedef SelfRef
+hi! link rustSelf SelfRef
+" TypeScript keywords: import/export/const/let/enum are blue, try/as are red, regex is red
+hi! link typescriptImport Keyword
+hi! link typescriptExport Keyword
+hi! link typescriptImportType Keyword
+hi! link typescriptVariable Keyword
+hi! link typescriptEnumKeyword Keyword
+hi! link typescriptTry Exception
+hi! link typescriptCastKeyword Exception
+hi! link typescriptRegexpString RegexStr
+hi! link typescriptInterfaceName Type
+" Python: logical/membership operators are red; decorators are magenta
+hi! link pythonOperator Exception
+hi! link pythonDecorator PreProc
+hi! link pythonDecoratorName PreProc
+" Rust module paths are muted, like namespaces
+hi! link rustModPath Delimiter
+" HTML attribute names are properties (orange)
+hi! link htmlArg ConfigKey
+
+" --- config-file keys (JSON/YAML/TOML): properties, orange, as in Neovim ---
+hi ConfigKey guifg={orange} ctermfg={orange_t}
+hi! link jsonKeyword ConfigKey
+hi! link yamlBlockMappingKey ConfigKey
+hi! link yamlFlowMappingKey ConfigKey
+hi! link tomlKey ConfigKey
+hi! link tomlTable ConfigKey
+hi! link tomlTableArray ConfigKey
+
+" --- CSS property names, same role ---
+hi! link cssProp ConfigKey
+hi! link cssCustomProp ConfigKey
+hi! link cssBackgroundProp ConfigKey
+hi! link cssBorderProp ConfigKey
+hi! link cssBoxProp ConfigKey
+hi! link cssColorProp ConfigKey
+hi! link cssFontProp ConfigKey
+hi! link cssGridProp ConfigKey
+hi! link cssFlexibleBoxProp ConfigKey
+hi! link cssListProp ConfigKey
+hi! link cssMultiColumnProp ConfigKey
+hi! link cssPositioningProp ConfigKey
+hi! link cssTextProp ConfigKey
+hi! link cssTransformProp ConfigKey
+hi! link cssTransitionProp ConfigKey
+hi! link cssAnimationProp ConfigKey
+hi! link cssUIProp ConfigKey
+hi! link cssIEUIProp ConfigKey
+hi! link cssAuralProp ConfigKey
+hi! link cssPagingProp ConfigKey
+hi! link cssPrintProp ConfigKey
+hi! link cssRenderProp ConfigKey
+hi! link cssGeneratedContentProp ConfigKey
+hi! link cssTableProp ConfigKey
+hi! link cssDimensionProp ConfigKey
+hi! link cssMobileTextProp ConfigKey
+hi! link cssHyerlinkProp ConfigKey
+
+" --- vim-gitgutter / vim-signify ---
+hi GitGutterAdd guifg={green} ctermfg={green_t}
+hi GitGutterChange guifg={yellow} ctermfg={yellow_t}
+hi GitGutterDelete guifg={red} ctermfg={red_t}
+hi! link SignifySignAdd GitGutterAdd
+hi! link SignifySignChange GitGutterChange
+hi! link SignifySignDelete GitGutterDelete
+
+" --- ALE / coc.nvim diagnostics ---
+hi ALEError guisp={red} gui=undercurl cterm=underline
+hi ALEWarning guisp={yellow} gui=undercurl cterm=underline
+hi ALEInfo guisp={cyan} gui=undercurl cterm=underline
+hi ALEErrorSign guifg={red} ctermfg={red_t}
+hi ALEWarningSign guifg={yellow} ctermfg={yellow_t}
+hi ALEInfoSign guifg={cyan} ctermfg={cyan_t}
+hi! link CocErrorSign ALEErrorSign
+hi! link CocWarningSign ALEWarningSign
+hi! link CocInfoSign ALEInfoSign
+hi! link CocHintSign ALEInfoSign
+hi CocErrorHighlight guisp={red} gui=undercurl cterm=underline
+hi CocWarningHighlight guisp={yellow} gui=undercurl cterm=underline
+hi CocInfoHighlight guisp={cyan} gui=undercurl cterm=underline
+hi CocHintHighlight guisp={blue} gui=undercurl cterm=underline
+hi CocInlayHint guifg={fg_dim} guibg={bg_highlight} ctermfg={fg_dim_t} ctermbg={bg_highlight_t} gui=italic cterm=italic
+
+" --- vim-better-whitespace ---
+hi ExtraWhitespace guibg={red} ctermbg={red_t}
+
+" --- fzf.vim / NERDTree / popups ---
+hi! link fzf1 Statement
+hi! link fzf2 Special
+hi! link fzf3 Comment
+hi! link NERDTreeDir Directory
+hi! link NERDTreeOpenable Directory
+hi! link NERDTreeClosable Directory
+hi! link NERDTreeCWD Title
+hi! link PopupNotification Pmenu

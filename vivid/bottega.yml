@@ -1,0 +1,132 @@
+# Bottega dircolors theme for vivid
+# Accents derived from a symmetric OKLCH lightness blend: each hue's target
+# lightness is pulled halfway between a flat L=0.78 baseline and that hue's
+# own natural full-saturation peak (computed from the pure sRGB primary),
+# applied identically to all seven hues -- so red/blue get pulled darker
+# and yellow/orange/green/cyan get pulled lighter, from one uniform rule.
+# Category structure modeled on vivid's official catppuccin-macchiato.yml.
+
+colors:
+  red:      'ef675c'
+  orange:   'ff9369'
+  yellow:   'dece49'
+  green:    '82cd81'
+  teal:     '18cfdb'
+  blue:     '77bcff'
+  pink:     'd59ef1'
+
+  text:      'b9c6d2'
+  subtext1:  'd2e0ec'
+  subtext0:  '99a6b1'
+  overlay2:  '99a6b1'
+  surface0:  '29343d'
+  surface2:  '162029'
+
+  base:      '05111b'
+  crust:     '05111b'
+
+core:
+  normal_text: {}
+  regular_file: {}
+  reset_to_normal: {}
+
+  directory:
+    foreground: blue
+
+  # Cyan-leaning shade of the same cool family as directories (blue), not
+  # a fully different hue -- same approach Tokyo Night's own eza/LS_COLORS
+  # export uses (its "blue1" symlink color is itself cyan-leaning), rather
+  # than Catppuccin's approach of a maximally-distinct hue (pink).
+  symlink:
+    foreground: teal
+
+  multi_hard_link: {}
+
+  fifo:
+    foreground: crust
+    background: blue
+
+  socket:
+    foreground: crust
+    background: orange
+
+  door:
+    foreground: crust
+    background: orange
+
+  block_device:
+    foreground: teal
+    background: surface0
+
+  character_device:
+    foreground: orange
+    background: surface0
+
+  broken_symlink:
+    foreground: crust
+    background: red
+
+  missing_symlink_target:
+    foreground: crust
+    background: red
+
+  setuid: {}
+  setgid: {}
+  file_with_capability: {}
+  sticky_other_writable: {}
+  other_writable: {}
+  sticky: {}
+
+  executable_file:
+    foreground: red
+    font-style: bold
+
+text:
+  special:
+    foreground: base
+    background: yellow
+
+  todo:
+    font-style: bold
+
+  licenses:
+    foreground: overlay2
+
+  configuration:
+    foreground: yellow
+
+  other:
+    foreground: yellow
+
+markup:
+  foreground: yellow
+
+programming:
+  source:
+    foreground: green
+
+  # Moved off teal -- it collided with symlink (both plain foreground, no
+  # background or style modifier to tell them apart at a glance). Yellow
+  # also groups tooling files thematically with configuration/markup.
+  tooling:
+    foreground: yellow
+
+    continuous-integration:
+      foreground: green
+
+media:
+  foreground: pink
+
+office:
+  foreground: red
+
+archives:
+  foreground: teal
+  font-style: underline
+
+executable:
+  foreground: red
+  font-style: bold
+
+unimportant:
+  foreground: subtext0

@@ -100,7 +100,8 @@ let g:terminal_ansi_colors = [${ansi.map((x) => `'${x}'`).join(", ")}]
 // (set g:lightline.colorscheme to that name).
 function writeLightline(theme, pal) {
   const name = theme.base.replace(/-/g, "_");
-  const e = (fg, bg, attr) => `['${pal[fg]}', '${pal[bg]}', ${toCterm(pal[fg])}, ${toCterm(pal[bg])}${attr ? `, '${attr}'` : ""}]`;
+  // lightline's pre-flatten format: [[guifg, ctermfg], [guibg, ctermbg], attr]
+  const e = (fg, bg, attr) => `[['${pal[fg]}', ${toCterm(pal[fg])}], ['${pal[bg]}', ${toCterm(pal[bg])}]${attr ? `, '${attr}'` : ""}]`;
   const mode = (key, accent) => [
     `let s:p.${key}.left = [ ${e("bg", accent, "bold")}, ${e("fg_bright", "bg_elevated")} ]`,
     `let s:p.${key}.middle = [ ${e("fg", "bg_highlight")} ]`,

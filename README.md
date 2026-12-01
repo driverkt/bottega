@@ -9,9 +9,9 @@ and re-tuned in OKLCH to a shared lightness, on a deep blue background.
 
 | Role | Normal | Bright |
 | --- | --- | --- |
-| red | `#ef675c` | `#ff7e71` |
+| red | `#ef656d` | `#ff7c82` |
 | orange | `#ff9369` | `#ffa97f` |
-| yellow | `#dece49` | `#f5e563` |
+| yellow | `#e4cb46` | `#fce260` |
 | green | `#82cd81` | `#98e497` |
 | cyan | `#18cfdb` | `#44e6f2` |
 | blue | `#77bcff` | `#8dd3ff` |

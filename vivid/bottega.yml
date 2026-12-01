@@ -7,9 +7,9 @@
 # Category structure modeled on vivid's official catppuccin-macchiato.yml.
 
 colors:
-  red:      'ef675c'
+  red:      'ef656d'
   orange:   'ff9369'
-  yellow:   'dece49'
+  yellow:   'e4cb46'
   green:    '82cd81'
   teal:     '18cfdb'
   blue:     '77bcff'

@@ -6,7 +6,7 @@
 typeset -A ZSH_HIGHLIGHT_STYLES
 
 ZSH_HIGHLIGHT_STYLES[default]='fg=#b9c6d2'
-ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=#ef675c'
+ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=#ef656d'
 ZSH_HIGHLIGHT_STYLES[reserved-word]='fg=#77bcff'
 ZSH_HIGHLIGHT_STYLES[suffix-alias]='fg=#18cfdb'
 ZSH_HIGHLIGHT_STYLES[global-alias]='fg=#18cfdb'
@@ -29,7 +29,7 @@ ZSH_HIGHLIGHT_STYLES[back-quoted-argument-delimiter]='fg=#99a6b1'
 ZSH_HIGHLIGHT_STYLES[single-quoted-argument]='fg=#82cd81'
 ZSH_HIGHLIGHT_STYLES[double-quoted-argument]='fg=#82cd81'
 ZSH_HIGHLIGHT_STYLES[dollar-quoted-argument]='fg=#82cd81'
-ZSH_HIGHLIGHT_STYLES[rc-quote]='fg=#dece49'
+ZSH_HIGHLIGHT_STYLES[rc-quote]='fg=#e4cb46'
 ZSH_HIGHLIGHT_STYLES[dollar-double-quoted-argument]='fg=#d59ef1'
 ZSH_HIGHLIGHT_STYLES[back-double-quoted-argument]='fg=#d59ef1'
 ZSH_HIGHLIGHT_STYLES[back-dollar-quoted-argument]='fg=#d59ef1'

@@ -11,10 +11,12 @@ meta:
     Shale Green, cyan: Alexandrite, blue: Marina, magenta: Amethyst Orchid).
     Each seed's hue is then re-expressed in OKLCH at a shared lightness of
     L=0.78 and chroma C=0.13, with three deliberate exceptions: red is
-    deepened to L=0.68, C=0.17, H=27 (a richer red instead of pink/coral);
+    deepened to L=0.68, C=0.17, H=19 (a richer red instead of pink/coral,
+    nudged from Burnt Sienna's hue 27 toward crimson to open a gap to orange);
     orange uses C=0.15 at Mandarin Orange's hue (H=41); yellow sits at
-    L=0.84, C=0.15, H=102 (Acacia's own lightness, so it reads as yellow
-    rather than olive). Blue's hue is snapped from Marina's 253 to 252 and
+    L=0.84, C=0.15, H=98 (Acacia's own lightness, nudged from its hue 102
+    toward gold, so it reads as yellow rather than olive and sits clear of
+    orange). Blue's hue is snapped from Marina's 253 to 252 and
     kept at the shared lightness. Bright ANSI variants add 0.07 OKLCH
     lightness (capped at 0.93) at the same chroma and hue. Neutrals are a
     low-chroma OKLCH ramp (C=0.022) at the background's own hue (244, derived
@@ -25,17 +27,17 @@ meta:
 
 accents:
   normal:
-    red:          'ef675c'
+    red:          'ef656d'
     orange:       'ff9369'
-    yellow:       'dece49'
+    yellow:       'e4cb46'
     green:        '82cd81'
     cyan:         '18cfdb'
     blue:         '77bcff'
     magenta:      'd59ef1'
   bright:
-    red:          'ff7e71'
+    red:          'ff7c82'
     orange:       'ffa97f'
-    yellow:       'f5e563'
+    yellow:       'fce260'
     green:        '98e497'
     cyan:         '44e6f2'
     blue:         '8dd3ff'

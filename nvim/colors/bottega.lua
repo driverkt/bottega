@@ -23,9 +23,9 @@ local c = {
   fg           = "#b9c6d2",
   fg_bright    = "#d2e0ec",
 
-  red      = "#ef675c", red_bright     = "#ff7e71",
+  red      = "#ef656d", red_bright     = "#ff7c82",
   orange   = "#ff9369", orange_bright  = "#ffa97f",
-  yellow   = "#dece49", yellow_bright  = "#f5e563",
+  yellow   = "#e4cb46", yellow_bright  = "#fce260",
   green    = "#82cd81", green_bright   = "#98e497",
   cyan     = "#18cfdb", cyan_bright    = "#44e6f2",
   blue     = "#77bcff", blue_bright    = "#8dd3ff",

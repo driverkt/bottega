@@ -243,7 +243,23 @@ hl("@lsp.type.type",          { link = "@type" })
 hl("@lsp.type.typeParameter", { link = "@type.definition" })
 hl("@lsp.type.variable",      { link = "@variable" })
 hl("@lsp.mod.readonly",       { italic = true })
+-- Constants have no naming convention in Go (CamelCase), so Treesitter only colors the declaration.
+-- gopls and jdtls report constants as read-only, which colors every use. Scoped to Go and Java:
+-- tsserver also marks every `const` local read-only.
+hl("@lsp.typemod.variable.readonly.go",   { link = "@constant" })
+hl("@lsp.typemod.variable.readonly.java", { link = "@constant" })
+hl("@lsp.typemod.property.readonly.java", { link = "@constant" })
 hl("@lsp.mod.deprecated",     { fg = c.fg_dim, strikethrough = true })
+-- Standard-library symbols and `self` keep the builtin colors Treesitter gives them
+-- (otherwise the class/function/variable rules above would repaint them).
+for _, t in ipairs({ "class", "enum", "interface", "struct", "type" }) do
+  hl("@lsp.typemod." .. t .. ".defaultLibrary", { link = "@type.builtin" })
+end
+hl("@lsp.typemod.function.defaultLibrary", { link = "@function.builtin" })
+hl("@lsp.typemod.method.defaultLibrary",   { link = "@function.builtin" })
+hl("@lsp.typemod.variable.defaultLibrary", { link = "@variable.builtin" })
+hl("@lsp.type.selfParameter",              { link = "@variable.builtin" })
+hl("@lsp.typemod.variable.constant",       { link = "@constant" })
 
 -- =========================================================================
 -- Diagnostics

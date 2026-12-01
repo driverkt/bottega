@@ -233,3 +233,31 @@ hi! link NERDTreeOpenable Directory
 hi! link NERDTreeClosable Directory
 hi! link NERDTreeCWD Title
 hi! link PopupNotification Pmenu
+
+" C, C++, Objective-C, Swift, Rust: aligned with Neovim's Treesitter colors.
+hi! link cType BuiltinType
+hi! link cppType BuiltinType
+hi! link cStructure Keyword
+hi! link cTypedef Keyword
+hi! link cppStructure Keyword
+hi! link cppModifier Keyword
+hi! link cConstant Boolean
+hi! link cppConstant Boolean
+hi! link cFormat String
+hi! link objcObjDef Keyword
+hi! link objcProperty Keyword
+hi! link objcProtocol Keyword
+hi! link objcPrincipalType BuiltinType
+hi! link objcHiddenArgument SelfRef
+hi! link swiftAttribute PreProc
+hi! link swiftDefinitionModifier Keyword
+hi! link swiftFuncDefinition Keyword
+hi! link swiftTypeDefinition Keyword
+hi! link swiftVarDefinition Keyword
+hi! link swiftNil Boolean
+hi! link rustUnsafeKeyword Keyword
+hi! link rustPubScopeCrate Delimiter
+hi! link objcType Type
+hi! link objcClass Type
+hi! link objcDeclPropAssignSemantics Constant
+hi! link objcDeclPropAtomicity Constant

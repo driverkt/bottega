@@ -866,6 +866,134 @@
     },
     {
       "scope": [
+        "entity.name.function.preprocessor"
+      ],
+      "settings": {
+        "foreground": "#d59ef1"
+      }
+    },
+    {
+      "scope": [
+        "constant.other.placeholder"
+      ],
+      "settings": {
+        "foreground": "#82cd81"
+      }
+    },
+    {
+      "scope": [
+        "keyword.other.unit.hexadecimal",
+        "keyword.other.unit.octal",
+        "keyword.other.unit.binary",
+        "keyword.other.unit.suffix"
+      ],
+      "settings": {
+        "foreground": "#e4cb46"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator.noexcept"
+      ],
+      "settings": {
+        "foreground": "#ef656d"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator.cast"
+      ],
+      "settings": {
+        "foreground": "#77bcff",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.scope-resolution"
+      ],
+      "settings": {
+        "foreground": "#99a6b1",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.enummember.cpp"
+      ],
+      "settings": {
+        "foreground": "#e4cb46"
+      }
+    },
+    {
+      "scope": [
+        "keyword.other.property.attribute"
+      ],
+      "settings": {
+        "foreground": "#e4cb46"
+      }
+    },
+    {
+      "scope": [
+        "storage.type.id.objc"
+      ],
+      "settings": {
+        "foreground": "#d59ef1",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "storage.modifier.attribute.swift",
+        "punctuation.definition.attribute.swift"
+      ],
+      "settings": {
+        "foreground": "#d59ef1"
+      }
+    },
+    {
+      "scope": [
+        "keyword.other.platform"
+      ],
+      "settings": {
+        "foreground": "#b9c6d2"
+      }
+    },
+    {
+      "scope": [
+        "variable.language.generic-parameter.swift"
+      ],
+      "settings": {
+        "foreground": "#18cfdb"
+      }
+    },
+    {
+      "scope": [
+        "variable.language.closure-parameter.swift"
+      ],
+      "settings": {
+        "foreground": "#b9c6d2"
+      }
+    },
+    {
+      "scope": [
+        "meta.embedded.line.swift"
+      ],
+      "settings": {
+        "foreground": "#b9c6d2"
+      }
+    },
+    {
+      "scope": [
+        "keyword.other.crate.rust"
+      ],
+      "settings": {
+        "foreground": "#99a6b1",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
         "invalid",
         "invalid.illegal"
       ],
@@ -894,7 +1022,10 @@
     "interface": "#18cfdb",
     "struct": "#18cfdb",
     "type": "#18cfdb",
-    "typeParameter": "#18cfdb",
+    "typeParameter": {
+      "foreground": "#18cfdb",
+      "bold": true
+    },
     "type.defaultLibrary": {
       "foreground": "#d59ef1",
       "italic": true
@@ -906,16 +1037,38 @@
       "foreground": "#77bcff",
       "bold": true
     },
+    "method.defaultLibrary": {
+      "foreground": "#77bcff",
+      "bold": true
+    },
     "variable": "#b9c6d2",
     "parameter": {
       "foreground": "#fa9858",
       "italic": true
     },
     "property": "#fa9858",
-    "enumMember": "#fa9858",
+    "enumMember": "#e4cb46",
     "decorator": "#d59ef1",
-    "variable.readonly": "#e4cb46",
+    "*.readonly": {
+      "italic": true
+    },
+    "variable.readonly:go": {
+      "foreground": "#e4cb46",
+      "italic": true
+    },
+    "variable.readonly:java": {
+      "foreground": "#e4cb46",
+      "italic": true
+    },
+    "property.readonly:java": {
+      "foreground": "#e4cb46",
+      "italic": true
+    },
     "variable.constant": "#e4cb46",
+    "*.deprecated": {
+      "foreground": "#76828d",
+      "strikethrough": true
+    },
     "keyword": "#77bcff",
     "string": "#82cd81",
     "number": "#e4cb46",

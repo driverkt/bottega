@@ -19,10 +19,10 @@ and re-tuned in OKLCH to a shared lightness, on a deep blue background.
 
 | Neutral | Hex |
 | --- | --- |
-| bg | `#05111b` |
-| bg_highlight | `#162029` |
-| bg_elevated | `#29343d` |
-| border | `#434e58` |
+| bg | `#0b1822` |
+| bg_highlight | `#1d2730` |
+| bg_elevated | `#313c45` |
+| border | `#47525c` |
 | fg_dim | `#76828d` |
 | fg_muted | `#99a6b1` |
 | fg | `#b9c6d2` |

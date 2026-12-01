@@ -19,11 +19,11 @@ colors:
   subtext1:  'd2e0ec'
   subtext0:  '99a6b1'
   overlay2:  '99a6b1'
-  surface0:  '29343d'
-  surface2:  '162029'
+  surface0:  '313c45'
+  surface2:  '1d2730'
 
-  base:      '05111b'
-  crust:     '05111b'
+  base:      '0b1822'
+  crust:     '0b1822'
 
 core:
   normal_text: {}

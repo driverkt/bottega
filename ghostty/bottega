@@ -2,16 +2,16 @@
 # Save as ~/.config/ghostty/themes/bottega
 # Then in your main config: theme = bottega
 
-background = #05111b
+background = #0b1822
 foreground = #b9c6d2
 
 cursor-color = #d2e0ec
-cursor-text = #05111b
+cursor-text = #0b1822
 
-selection-background = #29343d
+selection-background = #313c45
 selection-foreground = #d2e0ec
 
-palette = 0=#162029
+palette = 0=#1d2730
 palette = 1=#ef675c
 palette = 2=#82cd81
 palette = 3=#dece49

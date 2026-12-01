@@ -18,8 +18,10 @@ meta:
     kept at the shared lightness. Bright ANSI variants add 0.07 OKLCH
     lightness (capped at 0.93) at the same chroma and hue. Neutrals are a
     low-chroma OKLCH ramp (C=0.022) at the background's own hue (244, derived
-    from Pantone's Poseidon), using Meridian's lightness steps. One
-    background: a deep blue, #05111b.
+    from Pantone's Poseidon). The background sits at OKLCH L=0.202, a
+    +0.03 lift from the original near-black so it reads as deep blue rather
+    than black; the line-highlight and elevated steps moved up with it and
+    the border by half as much. One background: a deep blue, #0b1822.
 
 accents:
   normal:
@@ -41,10 +43,10 @@ accents:
 
 neutrals:
   bottega:
-    bg:           '05111b'
-    bg_highlight: '162029'
-    bg_elevated:  '29343d'
-    border:       '434e58'
+    bg:           '0b1822'
+    bg_highlight: '1d2730'
+    bg_elevated:  '313c45'
+    border:       '47525c'
     fg_dim:       '76828d'
     fg_muted:     '99a6b1'
     fg:           'b9c6d2'

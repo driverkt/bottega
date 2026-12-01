@@ -2,29 +2,29 @@
   <metaInfo><property name="created">generated</property><property name="ide">idea</property><property name="originalScheme">Bottega</property></metaInfo>
   <colors>
     <option name="CARET_COLOR" value="D2E0EC" />
-    <option name="CARET_ROW_COLOR" value="162029" />
+    <option name="CARET_ROW_COLOR" value="1D2730" />
     <option name="LINE_NUMBERS_COLOR" value="76828D" />
     <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="D2E0EC" />
-    <option name="SELECTION_BACKGROUND" value="29343D" />
+    <option name="SELECTION_BACKGROUND" value="313C45" />
     <option name="SELECTION_FOREGROUND" value="D2E0EC" />
-    <option name="GUTTER_BACKGROUND" value="05111B" />
-    <option name="INDENT_GUIDE" value="162029" />
-    <option name="SELECTED_INDENT_GUIDE" value="434E58" />
-    <option name="WHITESPACES" value="434E58" />
-    <option name="RIGHT_MARGIN_COLOR" value="162029" />
-    <option name="METHOD_SEPARATORS_COLOR" value="162029" />
+    <option name="GUTTER_BACKGROUND" value="0B1822" />
+    <option name="INDENT_GUIDE" value="1D2730" />
+    <option name="SELECTED_INDENT_GUIDE" value="47525C" />
+    <option name="WHITESPACES" value="47525C" />
+    <option name="RIGHT_MARGIN_COLOR" value="1D2730" />
+    <option name="METHOD_SEPARATORS_COLOR" value="1D2730" />
     <option name="ADDED_LINES_COLOR" value="82CD81" />
     <option name="MODIFIED_LINES_COLOR" value="DECE49" />
     <option name="DELETED_LINES_COLOR" value="EF675C" />
-    <option name="TEARLINE_COLOR" value="434E58" />
-    <option name="READONLY_FRAGMENT_BACKGROUND" value="162029" />
-    <option name="DOCUMENTATION_COLOR" value="29343D" />
+    <option name="TEARLINE_COLOR" value="47525C" />
+    <option name="READONLY_FRAGMENT_BACKGROUND" value="1D2730" />
+    <option name="DOCUMENTATION_COLOR" value="313C45" />
   </colors>
   <attributes>
     <option name="TEXT">
       <value>
         <option name="FOREGROUND" value="B9C6D2" />
-        <option name="BACKGROUND" value="05111B" />
+        <option name="BACKGROUND" value="0B1822" />
       </value>
     </option>
     <option name="DEFAULT_IDENTIFIER">
@@ -528,7 +528,7 @@
     <option name="MARKDOWN_CODE_SPAN">
       <value>
         <option name="FOREGROUND" value="DECE49" />
-        <option name="BACKGROUND" value="162029" />
+        <option name="BACKGROUND" value="1D2730" />
       </value>
     </option>
     <option name="MARKDOWN_LINK_TEXT">
@@ -562,30 +562,30 @@
     </option>
     <option name="SEARCH_RESULT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="05111B" />
+        <option name="FOREGROUND" value="0B1822" />
         <option name="BACKGROUND" value="DECE49" />
       </value>
     </option>
     <option name="TEXT_SEARCH_RESULT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="05111B" />
+        <option name="FOREGROUND" value="0B1822" />
         <option name="BACKGROUND" value="DECE49" />
       </value>
     </option>
     <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="05111B" />
+        <option name="FOREGROUND" value="0B1822" />
         <option name="BACKGROUND" value="FF9369" />
       </value>
     </option>
     <option name="IDENTIFIER_UNDER_CARET_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="29343D" />
+        <option name="BACKGROUND" value="313C45" />
       </value>
     </option>
     <option name="WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="29343D" />
+        <option name="BACKGROUND" value="313C45" />
       </value>
     </option>
     <option name="MATCHED_BRACE_ATTRIBUTES">
@@ -646,7 +646,7 @@
     </option>
     <option name="TODO_DEFAULT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="05111B" />
+        <option name="FOREGROUND" value="0B1822" />
         <option name="BACKGROUND" value="DECE49" />
         <option name="FONT_TYPE" value="1" />
       </value>
@@ -673,7 +673,7 @@
     </option>
     <option name="CONSOLE_BLACK_OUTPUT">
       <value>
-        <option name="FOREGROUND" value="162029" />
+        <option name="FOREGROUND" value="1D2730" />
       </value>
     </option>
     <option name="CONSOLE_RED_OUTPUT">

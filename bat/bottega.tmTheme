@@ -14,7 +14,7 @@
       <key>settings</key>
       <dict>
         <key>background</key>
-        <string>#05111b</string>
+        <string>#0b1822</string>
         <key>foreground</key>
         <string>#b9c6d2</string>
         <key>caret</key>
@@ -22,11 +22,11 @@
         <key>selection</key>
         <string>#77bcff55</string>
         <key>lineHighlight</key>
-        <string>#162029</string>
+        <string>#1d2730</string>
         <key>invisibles</key>
-        <string>#434e58</string>
+        <string>#47525c</string>
         <key>gutter</key>
-        <string>#05111b</string>
+        <string>#0b1822</string>
         <key>gutterForeground</key>
         <string>#76828d</string>
         <key>findHighlight</key>

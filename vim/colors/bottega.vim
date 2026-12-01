@@ -11,45 +11,45 @@ endif
 set background=dark
 let g:colors_name = "bottega"
 
-let g:terminal_ansi_colors = ['#162029', '#ef675c', '#82cd81', '#dece49', '#77bcff', '#d59ef1', '#18cfdb', '#b9c6d2', '#76828d', '#ff7e71', '#98e497', '#f5e563', '#8dd3ff', '#ecb4ff', '#44e6f2', '#d2e0ec']
+let g:terminal_ansi_colors = ['#1d2730', '#ef675c', '#82cd81', '#dece49', '#77bcff', '#d59ef1', '#18cfdb', '#b9c6d2', '#76828d', '#ff7e71', '#98e497', '#f5e563', '#8dd3ff', '#ecb4ff', '#44e6f2', '#d2e0ec']
 
-hi Normal guifg=#b9c6d2 ctermfg=251 guibg=#05111b ctermbg=233 gui=NONE cterm=NONE
-hi NormalFloat guifg=#b9c6d2 ctermfg=251 guibg=#29343d ctermbg=236 gui=NONE cterm=NONE
-hi NormalNC guifg=#b9c6d2 ctermfg=251 guibg=#05111b ctermbg=233 gui=NONE cterm=NONE
-hi FloatBorder guifg=#434e58 ctermfg=239 guibg=#29343d ctermbg=236 gui=NONE cterm=NONE
-hi FloatTitle guifg=#77bcff ctermfg=111 guibg=#29343d ctermbg=236 gui=bold cterm=bold
-hi Cursor guifg=#05111b ctermfg=233 guibg=#d2e0ec ctermbg=254 gui=NONE cterm=NONE
-hi CursorLine guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
+hi Normal guifg=#b9c6d2 ctermfg=251 guibg=#0b1822 ctermbg=233 gui=NONE cterm=NONE
+hi NormalFloat guifg=#b9c6d2 ctermfg=251 guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+hi NormalNC guifg=#b9c6d2 ctermfg=251 guibg=#0b1822 ctermbg=233 gui=NONE cterm=NONE
+hi FloatBorder guifg=#47525c ctermfg=239 guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+hi FloatTitle guifg=#77bcff ctermfg=111 guibg=#313c45 ctermbg=237 gui=bold cterm=bold
+hi Cursor guifg=#0b1822 ctermfg=233 guibg=#d2e0ec ctermbg=254 gui=NONE cterm=NONE
+hi CursorLine guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
 hi CursorLineNr guifg=#d2e0ec ctermfg=254 gui=bold cterm=bold
-hi CursorColumn guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
-hi ColorColumn guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
+hi CursorColumn guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+hi ColorColumn guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
 hi LineNr guifg=#76828d ctermfg=244 gui=NONE cterm=NONE
 hi SignColumn guifg=#76828d ctermfg=244 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
-hi Visual guibg=#29343d ctermbg=236 gui=NONE cterm=NONE
-hi VisualNOS guibg=#29343d ctermbg=236 gui=NONE cterm=NONE
-hi Search guifg=#05111b ctermfg=233 guibg=#dece49 ctermbg=185 gui=NONE cterm=NONE
-hi IncSearch guifg=#05111b ctermfg=233 guibg=#ff9369 ctermbg=209 gui=NONE cterm=NONE
-hi CurSearch guifg=#05111b ctermfg=233 guibg=#ff9369 ctermbg=209 gui=NONE cterm=NONE
-hi Substitute guifg=#05111b ctermfg=233 guibg=#d59ef1 ctermbg=183 gui=NONE cterm=NONE
-hi Pmenu guifg=#b9c6d2 ctermfg=251 guibg=#29343d ctermbg=236 gui=NONE cterm=NONE
-hi PmenuSel guifg=#05111b ctermfg=233 guibg=#77bcff ctermbg=111 gui=bold cterm=bold
-hi PmenuSbar guibg=#29343d ctermbg=236 gui=NONE cterm=NONE
-hi PmenuThumb guibg=#434e58 ctermbg=239 gui=NONE cterm=NONE
-hi PmenuBorder guifg=#434e58 ctermfg=239 guibg=#29343d ctermbg=236 gui=NONE cterm=NONE
-hi StatusLine guifg=#b9c6d2 ctermfg=251 guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
-hi StatusLineNC guifg=#76828d ctermfg=244 guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
-hi WinSeparator guifg=#434e58 ctermfg=239 gui=NONE cterm=NONE
-hi VertSplit guifg=#434e58 ctermfg=239 gui=NONE cterm=NONE
-hi TabLine guifg=#76828d ctermfg=244 guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
-hi TabLineFill guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
-hi TabLineSel guifg=#d2e0ec ctermfg=254 guibg=#29343d ctermbg=236 gui=bold cterm=bold
-hi Folded guifg=#76828d ctermfg=244 guibg=#162029 ctermbg=234 gui=italic cterm=italic
+hi Visual guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+hi VisualNOS guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+hi Search guifg=#0b1822 ctermfg=233 guibg=#dece49 ctermbg=185 gui=NONE cterm=NONE
+hi IncSearch guifg=#0b1822 ctermfg=233 guibg=#ff9369 ctermbg=209 gui=NONE cterm=NONE
+hi CurSearch guifg=#0b1822 ctermfg=233 guibg=#ff9369 ctermbg=209 gui=NONE cterm=NONE
+hi Substitute guifg=#0b1822 ctermfg=233 guibg=#d59ef1 ctermbg=183 gui=NONE cterm=NONE
+hi Pmenu guifg=#b9c6d2 ctermfg=251 guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+hi PmenuSel guifg=#0b1822 ctermfg=233 guibg=#77bcff ctermbg=111 gui=bold cterm=bold
+hi PmenuSbar guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+hi PmenuThumb guibg=#47525c ctermbg=239 gui=NONE cterm=NONE
+hi PmenuBorder guifg=#47525c ctermfg=239 guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+hi StatusLine guifg=#b9c6d2 ctermfg=251 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+hi StatusLineNC guifg=#76828d ctermfg=244 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+hi WinSeparator guifg=#47525c ctermfg=239 gui=NONE cterm=NONE
+hi VertSplit guifg=#47525c ctermfg=239 gui=NONE cterm=NONE
+hi TabLine guifg=#76828d ctermfg=244 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+hi TabLineFill guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+hi TabLineSel guifg=#d2e0ec ctermfg=254 guibg=#313c45 ctermbg=237 gui=bold cterm=bold
+hi Folded guifg=#76828d ctermfg=244 guibg=#1d2730 ctermbg=235 gui=italic cterm=italic
 hi FoldColumn guifg=#76828d ctermfg=244 gui=NONE cterm=NONE
 hi MatchParen guifg=#ff9369 ctermfg=209 gui=bold,underline cterm=bold,underline
-hi NonText guifg=#434e58 ctermfg=239 gui=NONE cterm=NONE
-hi Whitespace guifg=#434e58 ctermfg=239 gui=NONE cterm=NONE
-hi SpecialKey guifg=#434e58 ctermfg=239 gui=NONE cterm=NONE
-hi EndOfBuffer guifg=#05111b ctermfg=233 gui=NONE cterm=NONE
+hi NonText guifg=#47525c ctermfg=239 gui=NONE cterm=NONE
+hi Whitespace guifg=#47525c ctermfg=239 gui=NONE cterm=NONE
+hi SpecialKey guifg=#47525c ctermfg=239 gui=NONE cterm=NONE
+hi EndOfBuffer guifg=#0b1822 ctermfg=233 gui=NONE cterm=NONE
 hi Directory guifg=#77bcff ctermfg=111 gui=bold cterm=bold
 hi Title guifg=#77bcff ctermfg=111 gui=bold cterm=bold
 hi ModeMsg guifg=#b9c6d2 ctermfg=251 gui=NONE cterm=NONE
@@ -61,10 +61,10 @@ hi SpellBad guisp=#ef675c gui=undercurl cterm=underline
 hi SpellCap guisp=#dece49 gui=undercurl cterm=underline
 hi SpellRare guisp=#18cfdb gui=undercurl cterm=underline
 hi SpellLocal guisp=#77bcff gui=undercurl cterm=underline
-hi DiffAdd guifg=#82cd81 ctermfg=114 guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
-hi DiffChange guifg=#dece49 ctermfg=185 guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
-hi DiffDelete guifg=#ef675c ctermfg=203 guibg=#162029 ctermbg=234 gui=NONE cterm=NONE
-hi DiffText guifg=#18cfdb ctermfg=44 guibg=#29343d ctermbg=236 gui=bold cterm=bold
+hi DiffAdd guifg=#82cd81 ctermfg=114 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+hi DiffChange guifg=#dece49 ctermfg=185 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+hi DiffDelete guifg=#ef675c ctermfg=203 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+hi DiffText guifg=#18cfdb ctermfg=44 guibg=#313c45 ctermbg=237 gui=bold cterm=bold
 hi Comment guifg=#76828d ctermfg=244 gui=italic cterm=italic
 hi Constant guifg=#dece49 ctermfg=185 gui=NONE cterm=NONE
 hi String guifg=#82cd81 ctermfg=114 gui=NONE cterm=NONE
@@ -99,7 +99,7 @@ hi Debug guifg=#ef675c ctermfg=203 gui=NONE cterm=NONE
 hi Underlined guifg=#77bcff ctermfg=111 gui=underline cterm=underline
 hi Ignore guifg=#76828d ctermfg=244 gui=NONE cterm=NONE
 hi Error guifg=#ef675c ctermfg=203 gui=bold cterm=bold
-hi Todo guifg=#05111b ctermfg=233 guibg=#dece49 ctermbg=185 gui=bold cterm=bold
+hi Todo guifg=#0b1822 ctermfg=233 guibg=#dece49 ctermbg=185 gui=bold cterm=bold
 
 " --- language groups mirroring the Neovim treesitter roles (red keywords:
 "     return/throw/break/new/instanceof) ---
@@ -219,7 +219,7 @@ hi CocErrorHighlight guisp=#ef675c gui=undercurl cterm=underline
 hi CocWarningHighlight guisp=#dece49 gui=undercurl cterm=underline
 hi CocInfoHighlight guisp=#18cfdb gui=undercurl cterm=underline
 hi CocHintHighlight guisp=#77bcff gui=undercurl cterm=underline
-hi CocInlayHint guifg=#76828d guibg=#162029 ctermfg=244 ctermbg=234 gui=italic cterm=italic
+hi CocInlayHint guifg=#76828d guibg=#1d2730 ctermfg=244 ctermbg=235 gui=italic cterm=italic
 
 " --- vim-better-whitespace ---
 hi ExtraWhitespace guibg=#ef675c ctermbg=203

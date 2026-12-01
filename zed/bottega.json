@@ -87,9 +87,9 @@
         "terminal.ansi.bright_cyan": "#44e6f2",
         "terminal.ansi.bright_white": "#d2e0ec",
         "link_text.hover": "#44e6f2",
-        "conflict": "#ff9369",
-        "conflict.background": "#ff936922",
-        "conflict.border": "#ff936966",
+        "conflict": "#fa9858",
+        "conflict.background": "#fa985822",
+        "conflict.border": "#fa985866",
         "created": "#82cd81",
         "created.background": "#82cd8122",
         "created.border": "#82cd8166",
@@ -133,9 +133,9 @@
             "selection": "#ef656d3d"
           },
           {
-            "cursor": "#ff9369",
-            "background": "#ff9369",
-            "selection": "#ff93693d"
+            "cursor": "#fa9858",
+            "background": "#fa9858",
+            "selection": "#fa98583d"
           },
           {
             "cursor": "#e4cb46",
@@ -265,7 +265,7 @@
             "font_weight": null
           },
           "property": {
-            "color": "#ff9369",
+            "color": "#fa9858",
             "font_style": null,
             "font_weight": null
           },
@@ -285,7 +285,7 @@
             "font_weight": null
           },
           "punctuation.list_marker": {
-            "color": "#ff9369",
+            "color": "#fa9858",
             "font_style": null,
             "font_weight": null
           },
@@ -350,7 +350,7 @@
             "font_weight": null
           },
           "variable.member": {
-            "color": "#ff9369",
+            "color": "#fa9858",
             "font_style": null,
             "font_weight": null
           },

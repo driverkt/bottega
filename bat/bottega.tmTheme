@@ -30,7 +30,7 @@
         <key>gutterForeground</key>
         <string>#76828d</string>
         <key>findHighlight</key>
-        <string>#ff936988</string>
+        <string>#fa985888</string>
       </dict>
     </dict>
     <dict>
@@ -80,7 +80,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff9369</string>
+        <string>#fa9858</string>
         <key>fontStyle</key>
         <string></string>
       </dict>
@@ -93,7 +93,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff9369</string>
+        <string>#fa9858</string>
         <key>fontStyle</key>
         <string></string>
       </dict>
@@ -405,7 +405,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff9369</string>
+        <string>#fa9858</string>
         <key>fontStyle</key>
         <string>italic</string>
       </dict>
@@ -418,7 +418,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff9369</string>
+        <string>#fa9858</string>
         <key>fontStyle</key>
         <string></string>
       </dict>
@@ -600,7 +600,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff9369</string>
+        <string>#fa9858</string>
         <key>fontStyle</key>
         <string></string>
       </dict>
@@ -613,7 +613,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff9369</string>
+        <string>#fa9858</string>
         <key>fontStyle</key>
         <string></string>
       </dict>
@@ -665,7 +665,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff9369</string>
+        <string>#fa9858</string>
         <key>fontStyle</key>
         <string>bold</string>
       </dict>
@@ -821,7 +821,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff9369</string>
+        <string>#fa9858</string>
         <key>fontStyle</key>
         <string></string>
       </dict>
@@ -873,7 +873,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff9369</string>
+        <string>#fa9858</string>
         <key>fontStyle</key>
         <string></string>
       </dict>

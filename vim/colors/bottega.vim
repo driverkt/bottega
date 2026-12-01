@@ -28,8 +28,8 @@ hi SignColumn guifg=#76828d ctermfg=244 guibg=NONE ctermbg=NONE gui=NONE cterm=N
 hi Visual guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
 hi VisualNOS guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
 hi Search guifg=#0b1822 ctermfg=233 guibg=#e4cb46 ctermbg=185 gui=NONE cterm=NONE
-hi IncSearch guifg=#0b1822 ctermfg=233 guibg=#ff9369 ctermbg=209 gui=NONE cterm=NONE
-hi CurSearch guifg=#0b1822 ctermfg=233 guibg=#ff9369 ctermbg=209 gui=NONE cterm=NONE
+hi IncSearch guifg=#0b1822 ctermfg=233 guibg=#fa9858 ctermbg=209 gui=NONE cterm=NONE
+hi CurSearch guifg=#0b1822 ctermfg=233 guibg=#fa9858 ctermbg=209 gui=NONE cterm=NONE
 hi Substitute guifg=#0b1822 ctermfg=233 guibg=#d59ef1 ctermbg=183 gui=NONE cterm=NONE
 hi Pmenu guifg=#b9c6d2 ctermfg=251 guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
 hi PmenuSel guifg=#0b1822 ctermfg=233 guibg=#77bcff ctermbg=111 gui=bold cterm=bold
@@ -45,7 +45,7 @@ hi TabLineFill guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
 hi TabLineSel guifg=#d2e0ec ctermfg=254 guibg=#313c45 ctermbg=237 gui=bold cterm=bold
 hi Folded guifg=#76828d ctermfg=244 guibg=#1d2730 ctermbg=235 gui=italic cterm=italic
 hi FoldColumn guifg=#76828d ctermfg=244 gui=NONE cterm=NONE
-hi MatchParen guifg=#ff9369 ctermfg=209 gui=bold,underline cterm=bold,underline
+hi MatchParen guifg=#fa9858 ctermfg=209 gui=bold,underline cterm=bold,underline
 hi NonText guifg=#47525c ctermfg=239 gui=NONE cterm=NONE
 hi Whitespace guifg=#47525c ctermfg=239 gui=NONE cterm=NONE
 hi SpecialKey guifg=#47525c ctermfg=239 gui=NONE cterm=NONE
@@ -159,7 +159,7 @@ hi! link rustModPath Delimiter
 hi! link htmlArg ConfigKey
 
 " --- config-file keys (JSON/YAML/TOML): properties, orange, as in Neovim ---
-hi ConfigKey guifg=#ff9369 ctermfg=209
+hi ConfigKey guifg=#fa9858 ctermfg=209
 hi! link jsonKeyword ConfigKey
 hi! link yamlBlockMappingKey ConfigKey
 hi! link yamlFlowMappingKey ConfigKey

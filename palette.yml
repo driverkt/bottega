@@ -15,8 +15,8 @@ meta:
     nudged from Burnt Sienna's hue 27 toward crimson to open a gap to orange);
     orange uses C=0.14 at H=52 (Mandarin Orange's hue 41, nudged toward
     yellow so red-orange and orange-yellow sit about equally far apart); yellow sits at
-    L=0.84, C=0.15, H=98 (Acacia's own lightness, nudged from its hue 102
-    toward gold, so it reads as yellow rather than olive and sits clear of
+    L=0.84, C=0.15, H=100 (Acacia's own lightness, nudged from its hue 102
+    slightly toward gold, so it reads as yellow rather than olive and sits clear of
     orange). Blue's hue is snapped from Marina's 253 to 252 and
     kept at the shared lightness. Bright ANSI variants add 0.07 OKLCH
     lightness (capped at 0.93) at the same chroma and hue. Neutrals are a
@@ -30,7 +30,7 @@ accents:
   normal:
     red:          'ef656d'
     orange:       'fa9858'
-    yellow:       'e4cb46'
+    yellow:       'e2cc47'
     green:        '82cd81'
     cyan:         '18cfdb'
     blue:         '77bcff'
@@ -38,7 +38,7 @@ accents:
   bright:
     red:          'ff7c82'
     orange:       'fdab79'
-    yellow:       'fce260'
+    yellow:       'f9e361'
     green:        '98e497'
     cyan:         '44e6f2'
     blue:         '8dd3ff'

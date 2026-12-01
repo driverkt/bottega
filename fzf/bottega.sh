@@ -2,7 +2,7 @@
 export FZF_DEFAULT_OPTS=" \
 --color=fg:#b9c6d2,bg:#0b1822,hl:#77bcff \
 --color=fg+:#d2e0ec,bg+:#313c45,hl+:#18cfdb \
---color=info:#e4cb46,prompt:#ef656d,pointer:#18cfdb \
+--color=info:#e2cc47,prompt:#ef656d,pointer:#18cfdb \
 --color=marker:#82cd81,spinner:#77bcff,header:#76828d \
 --color=border:#47525c,label:#99a6b1 \
 --color=query:#b9c6d2:regular \

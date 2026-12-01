@@ -11,7 +11,7 @@ endif
 set background=dark
 let g:colors_name = "bottega"
 
-let g:terminal_ansi_colors = ['#1d2730', '#ef656d', '#82cd81', '#e4cb46', '#77bcff', '#d59ef1', '#18cfdb', '#b9c6d2', '#76828d', '#ff7c82', '#98e497', '#fce260', '#8dd3ff', '#ecb4ff', '#44e6f2', '#d2e0ec']
+let g:terminal_ansi_colors = ['#1d2730', '#ef656d', '#82cd81', '#e2cc47', '#77bcff', '#d59ef1', '#18cfdb', '#b9c6d2', '#76828d', '#ff7c82', '#98e497', '#f9e361', '#8dd3ff', '#ecb4ff', '#44e6f2', '#d2e0ec']
 
 hi Normal guifg=#b9c6d2 ctermfg=251 guibg=#0b1822 ctermbg=233 gui=NONE cterm=NONE
 hi NormalFloat guifg=#b9c6d2 ctermfg=251 guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
@@ -27,7 +27,7 @@ hi LineNr guifg=#76828d ctermfg=244 gui=NONE cterm=NONE
 hi SignColumn guifg=#76828d ctermfg=244 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
 hi Visual guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
 hi VisualNOS guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
-hi Search guifg=#0b1822 ctermfg=233 guibg=#e4cb46 ctermbg=185 gui=NONE cterm=NONE
+hi Search guifg=#0b1822 ctermfg=233 guibg=#e2cc47 ctermbg=185 gui=NONE cterm=NONE
 hi IncSearch guifg=#0b1822 ctermfg=233 guibg=#fa9858 ctermbg=209 gui=NONE cterm=NONE
 hi CurSearch guifg=#0b1822 ctermfg=233 guibg=#fa9858 ctermbg=209 gui=NONE cterm=NONE
 hi Substitute guifg=#0b1822 ctermfg=233 guibg=#d59ef1 ctermbg=183 gui=NONE cterm=NONE
@@ -55,23 +55,23 @@ hi Title guifg=#77bcff ctermfg=111 gui=bold cterm=bold
 hi ModeMsg guifg=#b9c6d2 ctermfg=251 gui=NONE cterm=NONE
 hi MoreMsg guifg=#82cd81 ctermfg=114 gui=NONE cterm=NONE
 hi Question guifg=#18cfdb ctermfg=44 gui=NONE cterm=NONE
-hi WarningMsg guifg=#e4cb46 ctermfg=185 gui=NONE cterm=NONE
+hi WarningMsg guifg=#e2cc47 ctermfg=185 gui=NONE cterm=NONE
 hi ErrorMsg guifg=#ef656d ctermfg=203 gui=NONE cterm=NONE
 hi SpellBad guisp=#ef656d gui=undercurl cterm=underline
-hi SpellCap guisp=#e4cb46 gui=undercurl cterm=underline
+hi SpellCap guisp=#e2cc47 gui=undercurl cterm=underline
 hi SpellRare guisp=#18cfdb gui=undercurl cterm=underline
 hi SpellLocal guisp=#77bcff gui=undercurl cterm=underline
 hi DiffAdd guifg=#82cd81 ctermfg=114 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
-hi DiffChange guifg=#e4cb46 ctermfg=185 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+hi DiffChange guifg=#e2cc47 ctermfg=185 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
 hi DiffDelete guifg=#ef656d ctermfg=203 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
 hi DiffText guifg=#18cfdb ctermfg=44 guibg=#313c45 ctermbg=237 gui=bold cterm=bold
 hi Comment guifg=#76828d ctermfg=244 gui=italic cterm=italic
-hi Constant guifg=#e4cb46 ctermfg=185 gui=NONE cterm=NONE
+hi Constant guifg=#e2cc47 ctermfg=185 gui=NONE cterm=NONE
 hi String guifg=#82cd81 ctermfg=114 gui=NONE cterm=NONE
 hi Character guifg=#82cd81 ctermfg=114 gui=NONE cterm=NONE
-hi Number guifg=#e4cb46 ctermfg=185 gui=NONE cterm=NONE
+hi Number guifg=#e2cc47 ctermfg=185 gui=NONE cterm=NONE
 hi Boolean guifg=#d59ef1 ctermfg=183 gui=bold cterm=bold
-hi Float guifg=#e4cb46 ctermfg=185 gui=NONE cterm=NONE
+hi Float guifg=#e2cc47 ctermfg=185 gui=NONE cterm=NONE
 hi Identifier guifg=#b9c6d2 ctermfg=251 gui=NONE cterm=NONE
 hi Function guifg=#77bcff ctermfg=111 gui=NONE cterm=NONE
 hi Statement guifg=#77bcff ctermfg=111 gui=italic cterm=italic
@@ -99,7 +99,7 @@ hi Debug guifg=#ef656d ctermfg=203 gui=NONE cterm=NONE
 hi Underlined guifg=#77bcff ctermfg=111 gui=underline cterm=underline
 hi Ignore guifg=#76828d ctermfg=244 gui=NONE cterm=NONE
 hi Error guifg=#ef656d ctermfg=203 gui=bold cterm=bold
-hi Todo guifg=#0b1822 ctermfg=233 guibg=#e4cb46 ctermbg=185 gui=bold cterm=bold
+hi Todo guifg=#0b1822 ctermfg=233 guibg=#e2cc47 ctermbg=185 gui=bold cterm=bold
 
 " --- language groups mirroring the Neovim treesitter roles (red keywords:
 "     return/throw/break/new/instanceof) ---
@@ -198,7 +198,7 @@ hi! link cssHyerlinkProp ConfigKey
 
 " --- vim-gitgutter / vim-signify ---
 hi GitGutterAdd guifg=#82cd81 ctermfg=114
-hi GitGutterChange guifg=#e4cb46 ctermfg=185
+hi GitGutterChange guifg=#e2cc47 ctermfg=185
 hi GitGutterDelete guifg=#ef656d ctermfg=203
 hi! link SignifySignAdd GitGutterAdd
 hi! link SignifySignChange GitGutterChange
@@ -206,17 +206,17 @@ hi! link SignifySignDelete GitGutterDelete
 
 " --- ALE / coc.nvim diagnostics ---
 hi ALEError guisp=#ef656d gui=undercurl cterm=underline
-hi ALEWarning guisp=#e4cb46 gui=undercurl cterm=underline
+hi ALEWarning guisp=#e2cc47 gui=undercurl cterm=underline
 hi ALEInfo guisp=#18cfdb gui=undercurl cterm=underline
 hi ALEErrorSign guifg=#ef656d ctermfg=203
-hi ALEWarningSign guifg=#e4cb46 ctermfg=185
+hi ALEWarningSign guifg=#e2cc47 ctermfg=185
 hi ALEInfoSign guifg=#18cfdb ctermfg=44
 hi! link CocErrorSign ALEErrorSign
 hi! link CocWarningSign ALEWarningSign
 hi! link CocInfoSign ALEInfoSign
 hi! link CocHintSign ALEInfoSign
 hi CocErrorHighlight guisp=#ef656d gui=undercurl cterm=underline
-hi CocWarningHighlight guisp=#e4cb46 gui=undercurl cterm=underline
+hi CocWarningHighlight guisp=#e2cc47 gui=undercurl cterm=underline
 hi CocInfoHighlight guisp=#18cfdb gui=undercurl cterm=underline
 hi CocHintHighlight guisp=#77bcff gui=undercurl cterm=underline
 hi CocInlayHint guifg=#76828d guibg=#1d2730 ctermfg=244 ctermbg=235 gui=italic cterm=italic

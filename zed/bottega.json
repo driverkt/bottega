@@ -44,7 +44,7 @@
         "tab_bar.background": "#1d2730",
         "tab.inactive_background": "#1d2730",
         "tab.active_background": "#0b1822",
-        "search.match_background": "#e4cb4655",
+        "search.match_background": "#e2cc4755",
         "panel.background": "#0b1822",
         "panel.focused_border": "#77bcff",
         "pane.focused_border": "#77bcff",
@@ -73,7 +73,7 @@
         "terminal.ansi.black": "#1d2730",
         "terminal.ansi.red": "#ef656d",
         "terminal.ansi.green": "#82cd81",
-        "terminal.ansi.yellow": "#e4cb46",
+        "terminal.ansi.yellow": "#e2cc47",
         "terminal.ansi.blue": "#77bcff",
         "terminal.ansi.magenta": "#d59ef1",
         "terminal.ansi.cyan": "#18cfdb",
@@ -81,7 +81,7 @@
         "terminal.ansi.bright_black": "#76828d",
         "terminal.ansi.bright_red": "#ff7c82",
         "terminal.ansi.bright_green": "#98e497",
-        "terminal.ansi.bright_yellow": "#fce260",
+        "terminal.ansi.bright_yellow": "#f9e361",
         "terminal.ansi.bright_blue": "#8dd3ff",
         "terminal.ansi.bright_magenta": "#ecb4ff",
         "terminal.ansi.bright_cyan": "#44e6f2",
@@ -105,18 +105,18 @@
         "info": "#18cfdb",
         "info.background": "#18cfdb22",
         "info.border": "#18cfdb66",
-        "modified": "#e4cb46",
-        "modified.background": "#e4cb4622",
-        "modified.border": "#e4cb4666",
+        "modified": "#e2cc47",
+        "modified.background": "#e2cc4722",
+        "modified.border": "#e2cc4766",
         "renamed": "#18cfdb",
         "renamed.background": "#18cfdb22",
         "renamed.border": "#18cfdb66",
         "success": "#82cd81",
         "success.background": "#82cd8122",
         "success.border": "#82cd8166",
-        "warning": "#e4cb46",
-        "warning.background": "#e4cb4622",
-        "warning.border": "#e4cb4666",
+        "warning": "#e2cc47",
+        "warning.background": "#e2cc4722",
+        "warning.border": "#e2cc4766",
         "hidden": "#76828d",
         "ignored": "#76828d",
         "predictive": "#76828d",
@@ -138,9 +138,9 @@
             "selection": "#fa98583d"
           },
           {
-            "cursor": "#e4cb46",
-            "background": "#e4cb46",
-            "selection": "#e4cb463d"
+            "cursor": "#e2cc47",
+            "background": "#e2cc47",
+            "selection": "#e2cc473d"
           },
           {
             "cursor": "#82cd81",
@@ -180,7 +180,7 @@
             "font_weight": null
           },
           "constant": {
-            "color": "#e4cb46",
+            "color": "#e2cc47",
             "font_style": null,
             "font_weight": null
           },
@@ -240,7 +240,7 @@
             "font_weight": null
           },
           "number": {
-            "color": "#e4cb46",
+            "color": "#e2cc47",
             "font_style": null,
             "font_weight": null
           },
@@ -325,7 +325,7 @@
             "font_weight": null
           },
           "text.literal": {
-            "color": "#e4cb46",
+            "color": "#e2cc47",
             "font_style": null,
             "font_weight": null
           },
@@ -355,7 +355,7 @@
             "font_weight": null
           },
           "variant": {
-            "color": "#e4cb46",
+            "color": "#e2cc47",
             "font_style": null,
             "font_weight": null
           }

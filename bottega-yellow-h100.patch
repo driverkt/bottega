@@ -1,0 +1,882 @@
+diff --git a/README.md b/README.md
+index ae89089..5e238b8 100644
+--- a/README.md
++++ b/README.md
+@@ -11,7 +11,7 @@ and re-tuned in OKLCH to a shared lightness, on a deep blue background.
+ | --- | --- | --- |
+ | red | `#ef656d` | `#ff7c82` |
+ | orange | `#fa9858` | `#fdab79` |
+-| yellow | `#e4cb46` | `#fce260` |
++| yellow | `#e2cc47` | `#f9e361` |
+ | green | `#82cd81` | `#98e497` |
+ | cyan | `#18cfdb` | `#44e6f2` |
+ | blue | `#77bcff` | `#8dd3ff` |
+diff --git a/bat/bottega.tmTheme b/bat/bottega.tmTheme
+index 9ac6f9e..d551b8c 100644
+--- a/bat/bottega.tmTheme
++++ b/bat/bottega.tmTheme
+@@ -158,7 +158,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string></string>
+       </dict>
+@@ -184,7 +184,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string></string>
+       </dict>
+@@ -496,7 +496,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string></string>
+       </dict>
+@@ -626,7 +626,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string></string>
+       </dict>
+@@ -678,7 +678,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string>bold</string>
+       </dict>
+@@ -769,7 +769,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string></string>
+       </dict>
+@@ -860,7 +860,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string></string>
+       </dict>
+@@ -912,7 +912,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string></string>
+       </dict>
+@@ -964,7 +964,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string></string>
+       </dict>
+@@ -977,7 +977,7 @@
+       <key>settings</key>
+       <dict>
+         <key>foreground</key>
+-        <string>#e4cb46</string>
++        <string>#e2cc47</string>
+         <key>fontStyle</key>
+         <string></string>
+       </dict>
+diff --git a/btm/bottega.toml b/btm/bottega.toml
+index f8d08fd..c854466 100644
+--- a/btm/bottega.toml
++++ b/btm/bottega.toml
+@@ -7,9 +7,9 @@
+ table_header_color = "#77bcff"
+ all_cpu_color = "#b9c6d2"
+ avg_cpu_color = "#ef656d"
+-cpu_core_colors = ["#77bcff", "#d59ef1", "#18cfdb", "#82cd81", "#e4cb46", "#fa9858", "#ef656d"]
++cpu_core_colors = ["#77bcff", "#d59ef1", "#18cfdb", "#82cd81", "#e2cc47", "#fa9858", "#ef656d"]
+ ram_color = "#82cd81"
+-swap_color = "#e4cb46"
++swap_color = "#e2cc47"
+ rx_color = "#82cd81"
+ tx_color = "#ef656d"
+ widget_title_color = "#b9c6d2"
+@@ -21,5 +21,5 @@ cursor_color = "#18cfdb"
+ selected_text_color = "#0b1822"
+ selected_bg_color = "#77bcff"
+ high_battery_color = "#82cd81"
+-medium_battery_color = "#e4cb46"
++medium_battery_color = "#e2cc47"
+ low_battery_color = "#ef656d"
+diff --git a/docs/palette.svg b/docs/palette.svg
+index 4aec027..a73c575 100644
+--- a/docs/palette.svg
++++ b/docs/palette.svg
+@@ -8,9 +8,9 @@
+     <rect x="124" y="50" width="84" height="56" rx="8" fill="#fa9858" stroke="#47525c" stroke-width="1"/>
+     <text x="124" y="123" font-size="12" fill="#b9c6d2">orange</text>
+     <text x="124" y="138" font-size="11" fill="#76828d">#fa9858</text>
+-    <rect x="220" y="50" width="84" height="56" rx="8" fill="#e4cb46" stroke="#47525c" stroke-width="1"/>
++    <rect x="220" y="50" width="84" height="56" rx="8" fill="#e2cc47" stroke="#47525c" stroke-width="1"/>
+     <text x="220" y="123" font-size="12" fill="#b9c6d2">yellow</text>
+-    <text x="220" y="138" font-size="11" fill="#76828d">#e4cb46</text>
++    <text x="220" y="138" font-size="11" fill="#76828d">#e2cc47</text>
+     <rect x="316" y="50" width="84" height="56" rx="8" fill="#82cd81" stroke="#47525c" stroke-width="1"/>
+     <text x="316" y="123" font-size="12" fill="#b9c6d2">green</text>
+     <text x="316" y="138" font-size="11" fill="#76828d">#82cd81</text>
+@@ -30,9 +30,9 @@
+     <rect x="124" y="190" width="84" height="56" rx="8" fill="#fdab79" stroke="#47525c" stroke-width="1"/>
+     <text x="124" y="263" font-size="12" fill="#b9c6d2">orange</text>
+     <text x="124" y="278" font-size="11" fill="#76828d">#fdab79</text>
+-    <rect x="220" y="190" width="84" height="56" rx="8" fill="#fce260" stroke="#47525c" stroke-width="1"/>
++    <rect x="220" y="190" width="84" height="56" rx="8" fill="#f9e361" stroke="#47525c" stroke-width="1"/>
+     <text x="220" y="263" font-size="12" fill="#b9c6d2">yellow</text>
+-    <text x="220" y="278" font-size="11" fill="#76828d">#fce260</text>
++    <text x="220" y="278" font-size="11" fill="#76828d">#f9e361</text>
+     <rect x="316" y="190" width="84" height="56" rx="8" fill="#98e497" stroke="#47525c" stroke-width="1"/>
+     <text x="316" y="263" font-size="12" fill="#b9c6d2">green</text>
+     <text x="316" y="278" font-size="11" fill="#76828d">#98e497</text>
+diff --git a/fzf/bottega.sh b/fzf/bottega.sh
+index a2b224b..0d0b0e0 100644
+--- a/fzf/bottega.sh
++++ b/fzf/bottega.sh
+@@ -2,7 +2,7 @@
+ export FZF_DEFAULT_OPTS=" \
+ --color=fg:#b9c6d2,bg:#0b1822,hl:#77bcff \
+ --color=fg+:#d2e0ec,bg+:#313c45,hl+:#18cfdb \
+---color=info:#e4cb46,prompt:#ef656d,pointer:#18cfdb \
++--color=info:#e2cc47,prompt:#ef656d,pointer:#18cfdb \
+ --color=marker:#82cd81,spinner:#77bcff,header:#76828d \
+ --color=border:#47525c,label:#99a6b1 \
+ --color=query:#b9c6d2:regular \
+diff --git a/ghostty/bottega b/ghostty/bottega
+index 90f4b57..f053c81 100644
+--- a/ghostty/bottega
++++ b/ghostty/bottega
+@@ -14,7 +14,7 @@ selection-foreground = #d2e0ec
+ palette = 0=#1d2730
+ palette = 1=#ef656d
+ palette = 2=#82cd81
+-palette = 3=#e4cb46
++palette = 3=#e2cc47
+ palette = 4=#77bcff
+ palette = 5=#d59ef1
+ palette = 6=#18cfdb
+@@ -22,7 +22,7 @@ palette = 7=#b9c6d2
+ palette = 8=#76828d
+ palette = 9=#ff7c82
+ palette = 10=#98e497
+-palette = 11=#fce260
++palette = 11=#f9e361
+ palette = 12=#8dd3ff
+ palette = 13=#ecb4ff
+ palette = 14=#44e6f2
+diff --git a/intellij/bottega.icls b/intellij/bottega.icls
+index 6733530..05259e7 100644
+--- a/intellij/bottega.icls
++++ b/intellij/bottega.icls
+@@ -14,7 +14,7 @@
+     <option name="RIGHT_MARGIN_COLOR" value="1D2730" />
+     <option name="METHOD_SEPARATORS_COLOR" value="1D2730" />
+     <option name="ADDED_LINES_COLOR" value="82CD81" />
+-    <option name="MODIFIED_LINES_COLOR" value="E4CB46" />
++    <option name="MODIFIED_LINES_COLOR" value="E2CC47" />
+     <option name="DELETED_LINES_COLOR" value="EF656D" />
+     <option name="TEARLINE_COLOR" value="47525C" />
+     <option name="READONLY_FRAGMENT_BACKGROUND" value="1D2730" />
+@@ -83,13 +83,13 @@
+     </option>
+     <option name="STATIC_FINAL_FIELD_ATTRIBUTES">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+         <option name="FONT_TYPE" value="2" />
+       </value>
+     </option>
+     <option name="DEFAULT_CONSTANT">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="DEFAULT_KEYWORD">
+@@ -116,12 +116,12 @@
+     </option>
+     <option name="DEFAULT_NUMBER">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="JAVA_NUMBER">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="DEFAULT_VALID_STRING_ESCAPE">
+@@ -287,7 +287,7 @@
+     </option>
+     <option name="ENUM_CONST">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="DEFAULT_METADATA">
+@@ -437,7 +437,7 @@
+     </option>
+     <option name="CSS.PROPERTY_VALUE">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="CSS.IDENT">
+@@ -459,12 +459,12 @@
+     </option>
+     <option name="CSS.COLOR">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="CSS.NUMBER">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="CSS.FUNCTION">
+@@ -491,7 +491,7 @@
+     </option>
+     <option name="MARKDOWN_HEADER_LEVEL_3">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+         <option name="FONT_TYPE" value="1" />
+       </value>
+     </option>
+@@ -527,7 +527,7 @@
+     </option>
+     <option name="MARKDOWN_CODE_SPAN">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+         <option name="BACKGROUND" value="1D2730" />
+       </value>
+     </option>
+@@ -563,13 +563,13 @@
+     <option name="SEARCH_RESULT_ATTRIBUTES">
+       <value>
+         <option name="FOREGROUND" value="0B1822" />
+-        <option name="BACKGROUND" value="E4CB46" />
++        <option name="BACKGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="TEXT_SEARCH_RESULT_ATTRIBUTES">
+       <value>
+         <option name="FOREGROUND" value="0B1822" />
+-        <option name="BACKGROUND" value="E4CB46" />
++        <option name="BACKGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
+@@ -610,7 +610,7 @@
+     </option>
+     <option name="WARNING_ATTRIBUTES">
+       <value>
+-        <option name="EFFECT_COLOR" value="E4CB46" />
++        <option name="EFFECT_COLOR" value="E2CC47" />
+         <option name="EFFECT_TYPE" value="2" />
+       </value>
+     </option>
+@@ -647,7 +647,7 @@
+     <option name="TODO_DEFAULT_ATTRIBUTES">
+       <value>
+         <option name="FOREGROUND" value="0B1822" />
+-        <option name="BACKGROUND" value="E4CB46" />
++        <option name="BACKGROUND" value="E2CC47" />
+         <option name="FONT_TYPE" value="1" />
+       </value>
+     </option>
+@@ -688,7 +688,7 @@
+     </option>
+     <option name="CONSOLE_YELLOW_OUTPUT">
+       <value>
+-        <option name="FOREGROUND" value="E4CB46" />
++        <option name="FOREGROUND" value="E2CC47" />
+       </value>
+     </option>
+     <option name="CONSOLE_BLUE_OUTPUT">
+@@ -728,7 +728,7 @@
+     </option>
+     <option name="CONSOLE_YELLOW_BRIGHT_OUTPUT">
+       <value>
+-        <option name="FOREGROUND" value="FCE260" />
++        <option name="FOREGROUND" value="F9E361" />
+       </value>
+     </option>
+     <option name="CONSOLE_BLUE_BRIGHT_OUTPUT">
+diff --git a/nvim/colors/bottega.lua b/nvim/colors/bottega.lua
+index 696162f..5689949 100644
+--- a/nvim/colors/bottega.lua
++++ b/nvim/colors/bottega.lua
+@@ -25,7 +25,7 @@ local c = {
+ 
+   red      = "#ef656d", red_bright     = "#ff7c82",
+   orange   = "#fa9858", orange_bright  = "#fdab79",
+-  yellow   = "#e4cb46", yellow_bright  = "#fce260",
++  yellow   = "#e2cc47", yellow_bright  = "#f9e361",
+   green    = "#82cd81", green_bright   = "#98e497",
+   cyan     = "#18cfdb", cyan_bright    = "#44e6f2",
+   blue     = "#77bcff", blue_bright    = "#8dd3ff",
+diff --git a/nvim/lua/lualine/themes/bottega.lua b/nvim/lua/lualine/themes/bottega.lua
+index 68732b5..98d5a66 100644
+--- a/nvim/lua/lualine/themes/bottega.lua
++++ b/nvim/lua/lualine/themes/bottega.lua
+@@ -9,7 +9,7 @@ local c = {
+   fg           = "#b9c6d2",
+   fg_bright    = "#d2e0ec",
+   red          = "#ef656d",
+-  yellow       = "#e4cb46",
++  yellow       = "#e2cc47",
+   green        = "#82cd81",
+   blue         = "#77bcff",
+   magenta      = "#d59ef1",
+diff --git a/palette.yml b/palette.yml
+index 2285752..9a2a640 100644
+--- a/palette.yml
++++ b/palette.yml
+@@ -15,8 +15,8 @@ meta:
+     nudged from Burnt Sienna's hue 27 toward crimson to open a gap to orange);
+     orange uses C=0.14 at H=52 (Mandarin Orange's hue 41, nudged toward
+     yellow so red-orange and orange-yellow sit about equally far apart); yellow sits at
+-    L=0.84, C=0.15, H=98 (Acacia's own lightness, nudged from its hue 102
+-    toward gold, so it reads as yellow rather than olive and sits clear of
++    L=0.84, C=0.15, H=100 (Acacia's own lightness, nudged from its hue 102
++    slightly toward gold, so it reads as yellow rather than olive and sits clear of
+     orange). Blue's hue is snapped from Marina's 253 to 252 and
+     kept at the shared lightness. Bright ANSI variants add 0.07 OKLCH
+     lightness (capped at 0.93) at the same chroma and hue. Neutrals are a
+@@ -30,7 +30,7 @@ accents:
+   normal:
+     red:          'ef656d'
+     orange:       'fa9858'
+-    yellow:       'e4cb46'
++    yellow:       'e2cc47'
+     green:        '82cd81'
+     cyan:         '18cfdb'
+     blue:         '77bcff'
+@@ -38,7 +38,7 @@ accents:
+   bright:
+     red:          'ff7c82'
+     orange:       'fdab79'
+-    yellow:       'fce260'
++    yellow:       'f9e361'
+     green:        '98e497'
+     cyan:         '44e6f2'
+     blue:         '8dd3ff'
+diff --git a/vim/autoload/lightline/colorscheme/bottega.vim b/vim/autoload/lightline/colorscheme/bottega.vim
+index 2cdf13f..3fce322 100644
+--- a/vim/autoload/lightline/colorscheme/bottega.vim
++++ b/vim/autoload/lightline/colorscheme/bottega.vim
+@@ -21,16 +21,16 @@ let s:p.replace.left = [ [['#0b1822', 233], ['#ef656d', 203], 'bold'], [['#d2e0e
+ let s:p.replace.middle = [ [['#b9c6d2', 251], ['#1d2730', 235]] ]
+ let s:p.replace.right = [ [['#0b1822', 233], ['#ef656d', 203], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
+ 
+-let s:p.command.left = [ [['#0b1822', 233], ['#e4cb46', 185], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
++let s:p.command.left = [ [['#0b1822', 233], ['#e2cc47', 185], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
+ let s:p.command.middle = [ [['#b9c6d2', 251], ['#1d2730', 235]] ]
+-let s:p.command.right = [ [['#0b1822', 233], ['#e4cb46', 185], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
++let s:p.command.right = [ [['#0b1822', 233], ['#e2cc47', 185], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
+ 
+ let s:p.terminal.left = [ [['#0b1822', 233], ['#18cfdb', 44], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
+ let s:p.terminal.middle = [ [['#b9c6d2', 251], ['#1d2730', 235]] ]
+ let s:p.terminal.right = [ [['#0b1822', 233], ['#18cfdb', 44], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
+ 
+ let s:p.normal.error = [ [['#0b1822', 233], ['#ef656d', 203], 'bold'] ]
+-let s:p.normal.warning = [ [['#0b1822', 233], ['#e4cb46', 185], 'bold'] ]
++let s:p.normal.warning = [ [['#0b1822', 233], ['#e2cc47', 185], 'bold'] ]
+ 
+ let s:p.inactive.left = [ [['#76828d', 244], ['#1d2730', 235]], [['#76828d', 244], ['#1d2730', 235]] ]
+ let s:p.inactive.middle = [ [['#76828d', 244], ['#1d2730', 235]] ]
+diff --git a/vim/colors/bottega.vim b/vim/colors/bottega.vim
+index 75c505e..db43bb3 100644
+--- a/vim/colors/bottega.vim
++++ b/vim/colors/bottega.vim
+@@ -11,7 +11,7 @@ endif
+ set background=dark
+ let g:colors_name = "bottega"
+ 
+-let g:terminal_ansi_colors = ['#1d2730', '#ef656d', '#82cd81', '#e4cb46', '#77bcff', '#d59ef1', '#18cfdb', '#b9c6d2', '#76828d', '#ff7c82', '#98e497', '#fce260', '#8dd3ff', '#ecb4ff', '#44e6f2', '#d2e0ec']
++let g:terminal_ansi_colors = ['#1d2730', '#ef656d', '#82cd81', '#e2cc47', '#77bcff', '#d59ef1', '#18cfdb', '#b9c6d2', '#76828d', '#ff7c82', '#98e497', '#f9e361', '#8dd3ff', '#ecb4ff', '#44e6f2', '#d2e0ec']
+ 
+ hi Normal guifg=#b9c6d2 ctermfg=251 guibg=#0b1822 ctermbg=233 gui=NONE cterm=NONE
+ hi NormalFloat guifg=#b9c6d2 ctermfg=251 guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+@@ -27,7 +27,7 @@ hi LineNr guifg=#76828d ctermfg=244 gui=NONE cterm=NONE
+ hi SignColumn guifg=#76828d ctermfg=244 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+ hi Visual guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+ hi VisualNOS guibg=#313c45 ctermbg=237 gui=NONE cterm=NONE
+-hi Search guifg=#0b1822 ctermfg=233 guibg=#e4cb46 ctermbg=185 gui=NONE cterm=NONE
++hi Search guifg=#0b1822 ctermfg=233 guibg=#e2cc47 ctermbg=185 gui=NONE cterm=NONE
+ hi IncSearch guifg=#0b1822 ctermfg=233 guibg=#fa9858 ctermbg=209 gui=NONE cterm=NONE
+ hi CurSearch guifg=#0b1822 ctermfg=233 guibg=#fa9858 ctermbg=209 gui=NONE cterm=NONE
+ hi Substitute guifg=#0b1822 ctermfg=233 guibg=#d59ef1 ctermbg=183 gui=NONE cterm=NONE
+@@ -55,23 +55,23 @@ hi Title guifg=#77bcff ctermfg=111 gui=bold cterm=bold
+ hi ModeMsg guifg=#b9c6d2 ctermfg=251 gui=NONE cterm=NONE
+ hi MoreMsg guifg=#82cd81 ctermfg=114 gui=NONE cterm=NONE
+ hi Question guifg=#18cfdb ctermfg=44 gui=NONE cterm=NONE
+-hi WarningMsg guifg=#e4cb46 ctermfg=185 gui=NONE cterm=NONE
++hi WarningMsg guifg=#e2cc47 ctermfg=185 gui=NONE cterm=NONE
+ hi ErrorMsg guifg=#ef656d ctermfg=203 gui=NONE cterm=NONE
+ hi SpellBad guisp=#ef656d gui=undercurl cterm=underline
+-hi SpellCap guisp=#e4cb46 gui=undercurl cterm=underline
++hi SpellCap guisp=#e2cc47 gui=undercurl cterm=underline
+ hi SpellRare guisp=#18cfdb gui=undercurl cterm=underline
+ hi SpellLocal guisp=#77bcff gui=undercurl cterm=underline
+ hi DiffAdd guifg=#82cd81 ctermfg=114 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+-hi DiffChange guifg=#e4cb46 ctermfg=185 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
++hi DiffChange guifg=#e2cc47 ctermfg=185 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+ hi DiffDelete guifg=#ef656d ctermfg=203 guibg=#1d2730 ctermbg=235 gui=NONE cterm=NONE
+ hi DiffText guifg=#18cfdb ctermfg=44 guibg=#313c45 ctermbg=237 gui=bold cterm=bold
+ hi Comment guifg=#76828d ctermfg=244 gui=italic cterm=italic
+-hi Constant guifg=#e4cb46 ctermfg=185 gui=NONE cterm=NONE
++hi Constant guifg=#e2cc47 ctermfg=185 gui=NONE cterm=NONE
+ hi String guifg=#82cd81 ctermfg=114 gui=NONE cterm=NONE
+ hi Character guifg=#82cd81 ctermfg=114 gui=NONE cterm=NONE
+-hi Number guifg=#e4cb46 ctermfg=185 gui=NONE cterm=NONE
++hi Number guifg=#e2cc47 ctermfg=185 gui=NONE cterm=NONE
+ hi Boolean guifg=#d59ef1 ctermfg=183 gui=bold cterm=bold
+-hi Float guifg=#e4cb46 ctermfg=185 gui=NONE cterm=NONE
++hi Float guifg=#e2cc47 ctermfg=185 gui=NONE cterm=NONE
+ hi Identifier guifg=#b9c6d2 ctermfg=251 gui=NONE cterm=NONE
+ hi Function guifg=#77bcff ctermfg=111 gui=NONE cterm=NONE
+ hi Statement guifg=#77bcff ctermfg=111 gui=italic cterm=italic
+@@ -99,7 +99,7 @@ hi Debug guifg=#ef656d ctermfg=203 gui=NONE cterm=NONE
+ hi Underlined guifg=#77bcff ctermfg=111 gui=underline cterm=underline
+ hi Ignore guifg=#76828d ctermfg=244 gui=NONE cterm=NONE
+ hi Error guifg=#ef656d ctermfg=203 gui=bold cterm=bold
+-hi Todo guifg=#0b1822 ctermfg=233 guibg=#e4cb46 ctermbg=185 gui=bold cterm=bold
++hi Todo guifg=#0b1822 ctermfg=233 guibg=#e2cc47 ctermbg=185 gui=bold cterm=bold
+ 
+ " --- language groups mirroring the Neovim treesitter roles (red keywords:
+ "     return/throw/break/new/instanceof) ---
+@@ -198,7 +198,7 @@ hi! link cssHyerlinkProp ConfigKey
+ 
+ " --- vim-gitgutter / vim-signify ---
+ hi GitGutterAdd guifg=#82cd81 ctermfg=114
+-hi GitGutterChange guifg=#e4cb46 ctermfg=185
++hi GitGutterChange guifg=#e2cc47 ctermfg=185
+ hi GitGutterDelete guifg=#ef656d ctermfg=203
+ hi! link SignifySignAdd GitGutterAdd
+ hi! link SignifySignChange GitGutterChange
+@@ -206,17 +206,17 @@ hi! link SignifySignDelete GitGutterDelete
+ 
+ " --- ALE / coc.nvim diagnostics ---
+ hi ALEError guisp=#ef656d gui=undercurl cterm=underline
+-hi ALEWarning guisp=#e4cb46 gui=undercurl cterm=underline
++hi ALEWarning guisp=#e2cc47 gui=undercurl cterm=underline
+ hi ALEInfo guisp=#18cfdb gui=undercurl cterm=underline
+ hi ALEErrorSign guifg=#ef656d ctermfg=203
+-hi ALEWarningSign guifg=#e4cb46 ctermfg=185
++hi ALEWarningSign guifg=#e2cc47 ctermfg=185
+ hi ALEInfoSign guifg=#18cfdb ctermfg=44
+ hi! link CocErrorSign ALEErrorSign
+ hi! link CocWarningSign ALEWarningSign
+ hi! link CocInfoSign ALEInfoSign
+ hi! link CocHintSign ALEInfoSign
+ hi CocErrorHighlight guisp=#ef656d gui=undercurl cterm=underline
+-hi CocWarningHighlight guisp=#e4cb46 gui=undercurl cterm=underline
++hi CocWarningHighlight guisp=#e2cc47 gui=undercurl cterm=underline
+ hi CocInfoHighlight guisp=#18cfdb gui=undercurl cterm=underline
+ hi CocHintHighlight guisp=#77bcff gui=undercurl cterm=underline
+ hi CocInlayHint guifg=#76828d guibg=#1d2730 ctermfg=244 ctermbg=235 gui=italic cterm=italic
+diff --git a/vivid/bottega.yml b/vivid/bottega.yml
+index ffe084a..bb93900 100644
+--- a/vivid/bottega.yml
++++ b/vivid/bottega.yml
+@@ -9,7 +9,7 @@
+ colors:
+   red:      'ef656d'
+   orange:   'fa9858'
+-  yellow:   'e4cb46'
++  yellow:   'e2cc47'
+   green:    '82cd81'
+   teal:     '18cfdb'
+   blue:     '77bcff'
+diff --git a/vscode/bottega.json b/vscode/bottega.json
+index 6233520..b83f7f3 100644
+--- a/vscode/bottega.json
++++ b/vscode/bottega.json
+@@ -24,7 +24,7 @@
+     "editor.wordHighlightBackground": "#313c45aa",
+     "editor.wordHighlightStrongBackground": "#313c45ff",
+     "editor.findMatchBackground": "#fa985888",
+-    "editor.findMatchHighlightBackground": "#e4cb4644",
++    "editor.findMatchHighlightBackground": "#e2cc4744",
+     "editor.hoverHighlightBackground": "#313c4588",
+     "editorBracketMatch.background": "#fa985833",
+     "editorBracketMatch.border": "#fa9858",
+@@ -35,25 +35,25 @@
+     "editorLink.activeForeground": "#18cfdb",
+     "editorBracketHighlight.foreground1": "#ef656d",
+     "editorBracketHighlight.foreground2": "#fa9858",
+-    "editorBracketHighlight.foreground3": "#e4cb46",
++    "editorBracketHighlight.foreground3": "#e2cc47",
+     "editorBracketHighlight.foreground4": "#82cd81",
+     "editorBracketHighlight.foreground5": "#18cfdb",
+     "editorBracketHighlight.foreground6": "#77bcff",
+     "editorBracketHighlight.unexpectedBracket.foreground": "#ef656d",
+     "editorError.foreground": "#ef656d",
+-    "editorWarning.foreground": "#e4cb46",
++    "editorWarning.foreground": "#e2cc47",
+     "editorInfo.foreground": "#18cfdb",
+     "editorHint.foreground": "#77bcff",
+     "editorGutter.background": "#0b1822",
+     "editorGutter.addedBackground": "#82cd81",
+-    "editorGutter.modifiedBackground": "#e4cb46",
++    "editorGutter.modifiedBackground": "#e2cc47",
+     "editorGutter.deletedBackground": "#ef656d",
+     "editorWidget.background": "#313c45",
+     "editorWidget.border": "#47525c",
+     "editorSuggestWidget.background": "#313c45",
+     "editorSuggestWidget.border": "#47525c",
+     "editorSuggestWidget.selectedBackground": "#1d2730",
+-    "editorSuggestWidget.highlightForeground": "#e4cb46",
++    "editorSuggestWidget.highlightForeground": "#e2cc47",
+     "editorHoverWidget.background": "#313c45",
+     "editorHoverWidget.border": "#47525c",
+     "peekView.border": "#77bcff",
+@@ -64,7 +64,7 @@
+     "diffEditor.insertedTextBackground": "#82cd8122",
+     "diffEditor.removedTextBackground": "#ef656d22",
+     "gitDecoration.addedResourceForeground": "#82cd81",
+-    "gitDecoration.modifiedResourceForeground": "#e4cb46",
++    "gitDecoration.modifiedResourceForeground": "#e2cc47",
+     "gitDecoration.deletedResourceForeground": "#ef656d",
+     "gitDecoration.untrackedResourceForeground": "#18cfdb",
+     "gitDecoration.ignoredResourceForeground": "#76828d",
+@@ -108,7 +108,7 @@
+     "list.activeSelectionForeground": "#d2e0ec",
+     "list.inactiveSelectionBackground": "#1d2730",
+     "list.hoverBackground": "#1d2730",
+-    "list.highlightForeground": "#e4cb46",
++    "list.highlightForeground": "#e2cc47",
+     "list.focusBackground": "#313c45",
+     "tree.indentGuidesStroke": "#47525c",
+     "input.background": "#1d2730",
+@@ -117,7 +117,7 @@
+     "input.placeholderForeground": "#76828d",
+     "inputOption.activeBorder": "#77bcff",
+     "inputValidation.errorBorder": "#ef656d",
+-    "inputValidation.warningBorder": "#e4cb46",
++    "inputValidation.warningBorder": "#e2cc47",
+     "inputValidation.infoBorder": "#18cfdb",
+     "dropdown.background": "#313c45",
+     "dropdown.border": "#47525c",
+@@ -136,9 +136,9 @@
+     "minimap.background": "#0b1822",
+     "minimap.selectionHighlight": "#77bcff",
+     "minimap.errorHighlight": "#ef656d",
+-    "minimap.warningHighlight": "#e4cb46",
++    "minimap.warningHighlight": "#e2cc47",
+     "minimapGutter.addedBackground": "#82cd81",
+-    "minimapGutter.modifiedBackground": "#e4cb46",
++    "minimapGutter.modifiedBackground": "#e2cc47",
+     "minimapGutter.deletedBackground": "#ef656d",
+     "menu.background": "#313c45",
+     "menu.foreground": "#b9c6d2",
+@@ -157,7 +157,7 @@
+     "textCodeBlock.background": "#1d2730",
+     "textBlockQuote.background": "#1d2730",
+     "textBlockQuote.border": "#47525c",
+-    "textPreformat.foreground": "#e4cb46",
++    "textPreformat.foreground": "#e2cc47",
+     "terminal.background": "#0b1822",
+     "terminal.foreground": "#b9c6d2",
+     "terminal.selectionBackground": "#77bcff55",
+@@ -165,7 +165,7 @@
+     "terminal.ansiBlack": "#1d2730",
+     "terminal.ansiRed": "#ef656d",
+     "terminal.ansiGreen": "#82cd81",
+-    "terminal.ansiYellow": "#e4cb46",
++    "terminal.ansiYellow": "#e2cc47",
+     "terminal.ansiBlue": "#77bcff",
+     "terminal.ansiMagenta": "#d59ef1",
+     "terminal.ansiCyan": "#18cfdb",
+@@ -173,7 +173,7 @@
+     "terminal.ansiBrightBlack": "#76828d",
+     "terminal.ansiBrightRed": "#ff7c82",
+     "terminal.ansiBrightGreen": "#98e497",
+-    "terminal.ansiBrightYellow": "#fce260",
++    "terminal.ansiBrightYellow": "#f9e361",
+     "terminal.ansiBrightBlue": "#8dd3ff",
+     "terminal.ansiBrightMagenta": "#ecb4ff",
+     "terminal.ansiBrightCyan": "#44e6f2",
+@@ -265,7 +265,7 @@
+         "constant.numeric"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46"
++        "foreground": "#e2cc47"
+       }
+     },
+     {
+@@ -286,7 +286,7 @@
+         "support.constant"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46"
++        "foreground": "#e2cc47"
+       }
+     },
+     {
+@@ -584,7 +584,7 @@
+         "meta.tag.metadata.doctype entity.other.attribute-name"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46"
++        "foreground": "#e2cc47"
+       }
+     },
+     {
+@@ -674,7 +674,7 @@
+         "meta.property-value"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46"
++        "foreground": "#e2cc47"
+       }
+     },
+     {
+@@ -713,7 +713,7 @@
+         "heading.3.markdown entity.name"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46",
++        "foreground": "#e2cc47",
+         "fontStyle": "bold"
+       }
+     },
+@@ -783,7 +783,7 @@
+         "markup.raw"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46"
++        "foreground": "#e2cc47"
+       }
+     },
+     {
+@@ -847,7 +847,7 @@
+         "markup.changed"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46"
++        "foreground": "#e2cc47"
+       }
+     },
+     {
+@@ -888,7 +888,7 @@
+         "keyword.other.unit.suffix"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46"
++        "foreground": "#e2cc47"
+       }
+     },
+     {
+@@ -922,7 +922,7 @@
+         "variable.other.enummember.cpp"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46"
++        "foreground": "#e2cc47"
+       }
+     },
+     {
+@@ -930,7 +930,7 @@
+         "keyword.other.property.attribute"
+       ],
+       "settings": {
+-        "foreground": "#e4cb46"
++        "foreground": "#e2cc47"
+       }
+     },
+     {
+@@ -1047,31 +1047,31 @@
+       "italic": true
+     },
+     "property": "#fa9858",
+-    "enumMember": "#e4cb46",
++    "enumMember": "#e2cc47",
+     "decorator": "#d59ef1",
+     "*.readonly": {
+       "italic": true
+     },
+     "variable.readonly:go": {
+-      "foreground": "#e4cb46",
++      "foreground": "#e2cc47",
+       "italic": true
+     },
+     "variable.readonly:java": {
+-      "foreground": "#e4cb46",
++      "foreground": "#e2cc47",
+       "italic": true
+     },
+     "property.readonly:java": {
+-      "foreground": "#e4cb46",
++      "foreground": "#e2cc47",
+       "italic": true
+     },
+-    "variable.constant": "#e4cb46",
++    "variable.constant": "#e2cc47",
+     "*.deprecated": {
+       "foreground": "#76828d",
+       "strikethrough": true
+     },
+     "keyword": "#77bcff",
+     "string": "#82cd81",
+-    "number": "#e4cb46",
++    "number": "#e2cc47",
+     "regexp": "#ef656d",
+     "comment": {
+       "foreground": "#76828d",
+diff --git a/zed/bottega.json b/zed/bottega.json
+index 27960b0..40ab9b8 100644
+--- a/zed/bottega.json
++++ b/zed/bottega.json
+@@ -44,7 +44,7 @@
+         "tab_bar.background": "#1d2730",
+         "tab.inactive_background": "#1d2730",
+         "tab.active_background": "#0b1822",
+-        "search.match_background": "#e4cb4655",
++        "search.match_background": "#e2cc4755",
+         "panel.background": "#0b1822",
+         "panel.focused_border": "#77bcff",
+         "pane.focused_border": "#77bcff",
+@@ -73,7 +73,7 @@
+         "terminal.ansi.black": "#1d2730",
+         "terminal.ansi.red": "#ef656d",
+         "terminal.ansi.green": "#82cd81",
+-        "terminal.ansi.yellow": "#e4cb46",
++        "terminal.ansi.yellow": "#e2cc47",
+         "terminal.ansi.blue": "#77bcff",
+         "terminal.ansi.magenta": "#d59ef1",
+         "terminal.ansi.cyan": "#18cfdb",
+@@ -81,7 +81,7 @@
+         "terminal.ansi.bright_black": "#76828d",
+         "terminal.ansi.bright_red": "#ff7c82",
+         "terminal.ansi.bright_green": "#98e497",
+-        "terminal.ansi.bright_yellow": "#fce260",
++        "terminal.ansi.bright_yellow": "#f9e361",
+         "terminal.ansi.bright_blue": "#8dd3ff",
+         "terminal.ansi.bright_magenta": "#ecb4ff",
+         "terminal.ansi.bright_cyan": "#44e6f2",
+@@ -105,18 +105,18 @@
+         "info": "#18cfdb",
+         "info.background": "#18cfdb22",
+         "info.border": "#18cfdb66",
+-        "modified": "#e4cb46",
+-        "modified.background": "#e4cb4622",
+-        "modified.border": "#e4cb4666",
++        "modified": "#e2cc47",
++        "modified.background": "#e2cc4722",
++        "modified.border": "#e2cc4766",
+         "renamed": "#18cfdb",
+         "renamed.background": "#18cfdb22",
+         "renamed.border": "#18cfdb66",
+         "success": "#82cd81",
+         "success.background": "#82cd8122",
+         "success.border": "#82cd8166",
+-        "warning": "#e4cb46",
+-        "warning.background": "#e4cb4622",
+-        "warning.border": "#e4cb4666",
++        "warning": "#e2cc47",
++        "warning.background": "#e2cc4722",
++        "warning.border": "#e2cc4766",
+         "hidden": "#76828d",
+         "ignored": "#76828d",
+         "predictive": "#76828d",
+@@ -138,9 +138,9 @@
+             "selection": "#fa98583d"
+           },
+           {
+-            "cursor": "#e4cb46",
+-            "background": "#e4cb46",
+-            "selection": "#e4cb463d"
++            "cursor": "#e2cc47",
++            "background": "#e2cc47",
++            "selection": "#e2cc473d"
+           },
+           {
+             "cursor": "#82cd81",
+@@ -180,7 +180,7 @@
+             "font_weight": null
+           },
+           "constant": {
+-            "color": "#e4cb46",
++            "color": "#e2cc47",
+             "font_style": null,
+             "font_weight": null
+           },
+@@ -240,7 +240,7 @@
+             "font_weight": null
+           },
+           "number": {
+-            "color": "#e4cb46",
++            "color": "#e2cc47",
+             "font_style": null,
+             "font_weight": null
+           },
+@@ -325,7 +325,7 @@
+             "font_weight": null
+           },
+           "text.literal": {
+-            "color": "#e4cb46",
++            "color": "#e2cc47",
+             "font_style": null,
+             "font_weight": null
+           },
+@@ -355,7 +355,7 @@
+             "font_weight": null
+           },
+           "variant": {
+-            "color": "#e4cb46",
++            "color": "#e2cc47",
+             "font_style": null,
+             "font_weight": null
+           }
+diff --git a/zsh-syntax-highlighting/bottega.zsh b/zsh-syntax-highlighting/bottega.zsh
+index 2ddc47f..cc4e0c6 100644
+--- a/zsh-syntax-highlighting/bottega.zsh
++++ b/zsh-syntax-highlighting/bottega.zsh
+@@ -29,7 +29,7 @@ ZSH_HIGHLIGHT_STYLES[back-quoted-argument-delimiter]='fg=#99a6b1'
+ ZSH_HIGHLIGHT_STYLES[single-quoted-argument]='fg=#82cd81'
+ ZSH_HIGHLIGHT_STYLES[double-quoted-argument]='fg=#82cd81'
+ ZSH_HIGHLIGHT_STYLES[dollar-quoted-argument]='fg=#82cd81'
+-ZSH_HIGHLIGHT_STYLES[rc-quote]='fg=#e4cb46'
++ZSH_HIGHLIGHT_STYLES[rc-quote]='fg=#e2cc47'
+ ZSH_HIGHLIGHT_STYLES[dollar-double-quoted-argument]='fg=#d59ef1'
+ ZSH_HIGHLIGHT_STYLES[back-double-quoted-argument]='fg=#d59ef1'
+ ZSH_HIGHLIGHT_STYLES[back-dollar-quoted-argument]='fg=#d59ef1'

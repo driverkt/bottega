@@ -11,7 +11,7 @@ and re-tuned in OKLCH to a shared lightness, on a deep blue background.
 | --- | --- | --- |
 | red | `#ef656d` | `#ff7c82` |
 | orange | `#fa9858` | `#fdab79` |
-| yellow | `#e4cb46` | `#fce260` |
+| yellow | `#e2cc47` | `#f9e361` |
 | green | `#82cd81` | `#98e497` |
 | cyan | `#18cfdb` | `#44e6f2` |
 | blue | `#77bcff` | `#8dd3ff` |

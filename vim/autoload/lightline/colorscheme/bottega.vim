@@ -21,16 +21,16 @@ let s:p.replace.left = [ [['#0b1822', 233], ['#ef656d', 203], 'bold'], [['#d2e0e
 let s:p.replace.middle = [ [['#b9c6d2', 251], ['#1d2730', 235]] ]
 let s:p.replace.right = [ [['#0b1822', 233], ['#ef656d', 203], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
 
-let s:p.command.left = [ [['#0b1822', 233], ['#e4cb46', 185], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
+let s:p.command.left = [ [['#0b1822', 233], ['#e2cc47', 185], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
 let s:p.command.middle = [ [['#b9c6d2', 251], ['#1d2730', 235]] ]
-let s:p.command.right = [ [['#0b1822', 233], ['#e4cb46', 185], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
+let s:p.command.right = [ [['#0b1822', 233], ['#e2cc47', 185], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
 
 let s:p.terminal.left = [ [['#0b1822', 233], ['#18cfdb', 44], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
 let s:p.terminal.middle = [ [['#b9c6d2', 251], ['#1d2730', 235]] ]
 let s:p.terminal.right = [ [['#0b1822', 233], ['#18cfdb', 44], 'bold'], [['#d2e0ec', 254], ['#313c45', 237]] ]
 
 let s:p.normal.error = [ [['#0b1822', 233], ['#ef656d', 203], 'bold'] ]
-let s:p.normal.warning = [ [['#0b1822', 233], ['#e4cb46', 185], 'bold'] ]
+let s:p.normal.warning = [ [['#0b1822', 233], ['#e2cc47', 185], 'bold'] ]
 
 let s:p.inactive.left = [ [['#76828d', 244], ['#1d2730', 235]], [['#76828d', 244], ['#1d2730', 235]] ]
 let s:p.inactive.middle = [ [['#76828d', 244], ['#1d2730', 235]] ]

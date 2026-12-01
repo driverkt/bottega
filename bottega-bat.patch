@@ -1,0 +1,1092 @@
+diff --git a/Makefile b/Makefile
+index 5c3f862..24aef82 100644
+--- a/Makefile
++++ b/Makefile
+@@ -3,11 +3,11 @@
+ #
+ #   make            regenerate everything that is out of date
+ #   make -B         force a full regeneration
+-#   make vscode     just one tool (vim, vscode, zed, intellij, docs)
++#   make vscode     just one tool (vim, vscode, zed, intellij, bat, docs)
+ #   make dist       regenerate and zip the repo
+ #   make clean      delete generated files
+ 
+-TOOLS := vim vscode zed intellij docs
++TOOLS := vim vscode zed intellij bat docs
+ NAME  := $(notdir $(CURDIR))
+ 
+ .PHONY: all $(TOOLS) clean dist help
+@@ -16,6 +16,9 @@ all: $(TOOLS)
+ $(TOOLS):
+ 	$(MAKE) -C $@
+ 
++# bat is derived from the generated VS Code theme
++bat: vscode
++
+ clean:
+ 	@for d in $(TOOLS); do $(MAKE) -C $$d clean || exit 1; done
+ 
+diff --git a/README.md b/README.md
+index ce1c495..507b2a3 100644
+--- a/README.md
++++ b/README.md
+@@ -52,7 +52,7 @@ bottega/
+ ├── vscode/ zed/ intellij/                generated from nvim
+ ├── docs/palette.svg                      the swatch image above, generated
+ ├── Makefile, theme.json, tools/          build entry point, theme names, shared helpers
+-└── bat/                                  not built yet (needs a .tmTheme)
++└── bat/bottega.tmTheme                   generated from vscode, see bat/README.md
+ ```
+ 
+ ## Building
+diff --git a/bat/Makefile b/bat/Makefile
+new file mode 100644
+index 0000000..9b44a18
+--- /dev/null
++++ b/bat/Makefile
+@@ -0,0 +1,13 @@
++include ../tools/common.mk
++
++OUT := $(addsuffix .tmTheme,$(THEMES))
++
++.PHONY: all clean
++all: $(OUT)
++
++# built from the generated VS Code theme (the top-level Makefile builds vscode first)
++%.tmTheme: ../vscode/%.json generate.mjs $(LIB)
++	$(NODE) generate.mjs ../nvim/colors/$*.lua
++
++clean:
++	rm -f $(OUT)
+diff --git a/bat/README.md b/bat/README.md
+index d6d63e2..01a6c88 100644
+--- a/bat/README.md
++++ b/bat/README.md
+@@ -1,2 +1,16 @@
+-Not built yet -- coming in a later pass. See ../palette.yml for the source
+-values this will be derived from.
++# bat
++
++`generate.mjs` builds `bottega.tmTheme` from the generated VS Code theme (run `make` in the repo root).
++
++Install:
++
++```sh
++mkdir -p "$(bat --config-dir)/themes"
++ln -sf /path/to/bottega/bat/bottega.tmTheme "$(bat --config-dir)/themes/"
++bat cache --build
++bat --list-themes | grep bottega
++```
++
++bat names a theme after its file, so the name is `bottega`. Select it with
++`--theme="bottega"` in `$(bat --config-file)`, or `export BAT_THEME="bottega"`.
++For italic comments and keywords add `--italic-text=always`.
+diff --git a/bat/bottega.tmTheme b/bat/bottega.tmTheme
+new file mode 100644
+index 0000000..84d1e61
+--- /dev/null
++++ b/bat/bottega.tmTheme
+@@ -0,0 +1,909 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
++<!-- Bottega: bat / Sublime Text theme.
++     GENERATED from vscode/bottega.json by bat/generate.mjs. Edit nvim/colors/bottega.lua instead. -->
++<plist version="1.0">
++<dict>
++  <key>name</key>
++  <string>Bottega</string>
++  <key>uuid</key>
++  <string>9489bb81-2191-4180-0d12-3b03348a344c</string>
++  <key>settings</key>
++  <array>
++    <dict>
++      <key>settings</key>
++      <dict>
++        <key>background</key>
++        <string>#05111b</string>
++        <key>foreground</key>
++        <string>#b9c6d2</string>
++        <key>caret</key>
++        <string>#d2e0ec</string>
++        <key>selection</key>
++        <string>#77bcff55</string>
++        <key>lineHighlight</key>
++        <string>#162029</string>
++        <key>invisibles</key>
++        <string>#434e58</string>
++        <key>gutter</key>
++        <string>#05111b</string>
++        <key>gutterForeground</key>
++        <string>#76828d</string>
++        <key>findHighlight</key>
++        <string>#ff936988</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>comment</string>
++      <key>scope</key>
++      <string>comment, punctuation.definition.comment</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#76828d</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>comment.block.documentation</string>
++      <key>scope</key>
++      <string>comment.block.documentation, comment.line.documentation</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#76828d</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>string</string>
++      <key>scope</key>
++      <string>string, string.quoted, punctuation.definition.string</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#82cd81</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>string.unquoted.argument.shell</string>
++      <key>scope</key>
++      <string>string.unquoted.argument.shell</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ff9369</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>constant.other.option.shell</string>
++      <key>scope</key>
++      <string>constant.other.option.shell, constant.other.option.dash.shell</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ff9369</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.name.command.shell</string>
++      <key>scope</key>
++      <string>entity.name.command.shell</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.other.attribute-name.bracket.shell</string>
++      <key>scope</key>
++      <string>entity.other.attribute-name.bracket.shell</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#99a6b1</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>string.regexp</string>
++      <key>scope</key>
++      <string>string.regexp</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ef675c</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>constant.character.escape</string>
++      <key>scope</key>
++      <string>constant.character.escape, string.escape</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#d59ef1</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>constant.numeric</string>
++      <key>scope</key>
++      <string>constant.numeric</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#dece49</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>constant.language</string>
++      <key>scope</key>
++      <string>constant.language, constant.language.boolean</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#d59ef1</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>constant</string>
++      <key>scope</key>
++      <string>constant, constant.other, variable.other.constant, support.constant</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#dece49</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>keyword</string>
++      <key>scope</key>
++      <string>keyword, keyword.control, keyword.control.conditional, keyword.control.loop</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>keyword.control.flow.python</string>
++      <key>scope</key>
++      <string>keyword.control.flow.python</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>keyword.control.import</string>
++      <key>scope</key>
++      <string>keyword.control.import, keyword.control.export, keyword.control.from, keyword.control.default, keyword.other.import, keyword.control.at-rule.import</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>keyword.control.flow</string>
++      <key>scope</key>
++      <string>keyword.control.flow, keyword.control.return, keyword.control.exception, keyword.control.throw, keyword.control.catch, keyword.operator.new, keyword.control.trycatch, keyword.control.try, keyword.control.finally, keyword.control.new, keyword.control.as, keyword.operator.logical.lua, keyword.operator.expression, keyword.operator.word, keyword.operator.wordlike, keyword.operator.logical.python, keyword.operator.instanceof, keyword.operator.typeof</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ef675c</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>keyword.operator</string>
++      <key>scope</key>
++      <string>keyword.operator, punctuation.separator.key-value, storage.type.function.arrow</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#99a6b1</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>storage</string>
++      <key>scope</key>
++      <string>storage, storage.type, storage.type.function, storage.type.class</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>storage.modifier</string>
++      <key>scope</key>
++      <string>storage.modifier, keyword.other.modifier</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>storage.type.primitive</string>
++      <key>scope</key>
++      <string>storage.type.primitive, support.type.primitive, storage.type.built-in, keyword.type, support.type.builtin, support.type.python, storage.type.numeric, storage.type.string, storage.type.boolean, storage.type.error, storage.type.local.java, keyword.channel.go</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#d59ef1</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>keyword.type.go</string>
++      <key>scope</key>
++      <string>keyword.type.go</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.name.type</string>
++      <key>scope</key>
++      <string>entity.name.type, entity.name.class, entity.other.inherited-class, support.class, support.type, entity.name.type.class, entity.name.type.interface, entity.name.type.enum, storage.type.java, storage.type.generic.java, meta.return-type</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#18cfdb</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>storage.modifier.package.java</string>
++      <key>scope</key>
++      <string>storage.modifier.package.java, storage.modifier.import.java</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#b9c6d2</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.name.type.package.go</string>
++      <key>scope</key>
++      <string>entity.name.type.package.go, meta.statement.import.python</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#99a6b1</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.name.function</string>
++      <key>scope</key>
++      <string>entity.name.function, meta.function-call entity.name.function, support.function, meta.function-call.generic, entity.name.function.member</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>support.function.builtin</string>
++      <key>scope</key>
++      <string>support.function.builtin</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.name.function.constructor</string>
++      <key>scope</key>
++      <string>entity.name.function.constructor, meta.new-expression entity.name.type</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#18cfdb</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>variable</string>
++      <key>scope</key>
++      <string>variable, variable.other, variable.other.readwrite</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#b9c6d2</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>variable.parameter</string>
++      <key>scope</key>
++      <string>variable.parameter, meta.parameters variable</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ff9369</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>variable.other.property</string>
++      <key>scope</key>
++      <string>variable.other.property, variable.other.object.property, support.variable.property, meta.attribute.python, entity.other.attribute.lua, variable.other.enummember, meta.object-literal.key, variable.object.property, entity.name.variable.field</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ff9369</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>variable.parameter.function.language.special.self.python</string>
++      <key>scope</key>
++      <string>variable.parameter.function.language.special.self.python</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ef675c</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>variable.language</string>
++      <key>scope</key>
++      <string>variable.language, variable.language.this, variable.language.self, variable.language.super</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ef675c</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.name.namespace</string>
++      <key>scope</key>
++      <string>entity.name.namespace, entity.name.module, entity.name.package, support.module</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#99a6b1</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>meta.decorator</string>
++      <key>scope</key>
++      <string>meta.decorator, meta.annotation, entity.name.function.decorator, storage.type.annotation, punctuation.decorator, punctuation.definition.decorator, punctuation.definition.annotation, meta.attribute.rust, meta.decorator meta.function-call entity.name.function, entity.name.function.macro.rust, entity.name.type.option.rust, entity.name.type.result.rust, entity.name.type.lifetime.rust, string.regexp keyword.other, constant.character.entity</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#d59ef1</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>comment.line.double-dash.documentation.lua storage.type.annotation.lua</string>
++      <key>scope</key>
++      <string>comment.line.double-dash.documentation.lua storage.type.annotation.lua, comment.line.double-dash.documentation.lua entity.name.variable.lua, comment.line.double-dash.documentation.lua support.type.lua</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#76828d</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>meta.tag.metadata.doctype entity.name.tag</string>
++      <key>scope</key>
++      <string>meta.tag.metadata.doctype entity.name.tag, meta.tag.metadata.doctype entity.other.attribute-name</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#dece49</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>meta.attribute.href.html string.quoted.double.html</string>
++      <key>scope</key>
++      <string>meta.attribute.href.html string.quoted.double.html, meta.attribute.src.html string.quoted.double.html, meta.attribute.href.html string.quoted.single.html, meta.attribute.src.html string.quoted.single.html</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#18cfdb</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>storage.type.string.python</string>
++      <key>scope</key>
++      <string>storage.type.string.python</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#82cd81</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>new.expr meta.function-call entity.name.function</string>
++      <key>scope</key>
++      <string>new.expr meta.function-call entity.name.function</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#18cfdb</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>punctuation</string>
++      <key>scope</key>
++      <string>punctuation, meta.brace, punctuation.separator, punctuation.terminator</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#99a6b1</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>punctuation.section.embedded</string>
++      <key>scope</key>
++      <string>punctuation.section.embedded, punctuation.definition.template-expression</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#d59ef1</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.name.tag</string>
++      <key>scope</key>
++      <string>entity.name.tag</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>punctuation.definition.tag</string>
++      <key>scope</key>
++      <string>punctuation.definition.tag</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#99a6b1</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.other.attribute-name</string>
++      <key>scope</key>
++      <string>entity.other.attribute-name</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ff9369</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>support.type.property-name.css</string>
++      <key>scope</key>
++      <string>support.type.property-name.css, support.type.property-name, meta.property-name</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ff9369</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>support.constant.property-value</string>
++      <key>scope</key>
++      <string>support.constant.property-value, meta.property-value</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#dece49</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>entity.other.attribute-name.class.css</string>
++      <key>scope</key>
++      <string>entity.other.attribute-name.class.css, entity.other.attribute-name.id.css, entity.name.tag.css</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#18cfdb</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.heading.1</string>
++      <key>scope</key>
++      <string>markup.heading.1, heading.1.markdown entity.name</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ef675c</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.heading.2</string>
++      <key>scope</key>
++      <string>markup.heading.2, heading.2.markdown entity.name</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ff9369</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.heading.3</string>
++      <key>scope</key>
++      <string>markup.heading.3, heading.3.markdown entity.name</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#dece49</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.heading.4</string>
++      <key>scope</key>
++      <string>markup.heading.4, heading.4.markdown entity.name</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#82cd81</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.heading.5</string>
++      <key>scope</key>
++      <string>markup.heading.5, heading.5.markdown entity.name</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#18cfdb</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.heading.6</string>
++      <key>scope</key>
++      <string>markup.heading.6, heading.6.markdown entity.name, markup.heading, entity.name.section</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.bold</string>
++      <key>scope</key>
++      <string>markup.bold</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#d2e0ec</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.italic</string>
++      <key>scope</key>
++      <string>markup.italic</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#b9c6d2</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.strikethrough</string>
++      <key>scope</key>
++      <string>markup.strikethrough</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#76828d</string>
++        <key>fontStyle</key>
++        <string>strikethrough</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.inline.raw</string>
++      <key>scope</key>
++      <string>markup.inline.raw, markup.fenced_code, markup.raw</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#dece49</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.underline.link</string>
++      <key>scope</key>
++      <string>markup.underline.link, string.other.link.destination</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#18cfdb</string>
++        <key>fontStyle</key>
++        <string>underline</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>string.other.link.title</string>
++      <key>scope</key>
++      <string>string.other.link.title, constant.other.reference.link</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#77bcff</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.quote</string>
++      <key>scope</key>
++      <string>markup.quote, punctuation.definition.quote</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#76828d</string>
++        <key>fontStyle</key>
++        <string>italic</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.list punctuation.definition.list</string>
++      <key>scope</key>
++      <string>markup.list punctuation.definition.list, beginning.punctuation.definition.list</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ff9369</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.inserted</string>
++      <key>scope</key>
++      <string>markup.inserted, meta.diff.header.to-file</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#82cd81</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.deleted</string>
++      <key>scope</key>
++      <string>markup.deleted, meta.diff.header.from-file</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ef675c</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>markup.changed</string>
++      <key>scope</key>
++      <string>markup.changed</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#dece49</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>support.type.property-name.json</string>
++      <key>scope</key>
++      <string>support.type.property-name.json, entity.name.tag.yaml, support.type.property-name.toml, support.type.property-name.table.toml, support.type.property-name.array.toml, entity.other.attribute-name.table.toml, entity.other.attribute-name.table.array.toml</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ff9369</string>
++        <key>fontStyle</key>
++        <string></string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>invalid</string>
++      <key>scope</key>
++      <string>invalid, invalid.illegal</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#ef675c</string>
++        <key>fontStyle</key>
++        <string>bold</string>
++      </dict>
++    </dict>
++    <dict>
++      <key>name</key>
++      <string>invalid.deprecated</string>
++      <key>scope</key>
++      <string>invalid.deprecated</string>
++      <key>settings</key>
++      <dict>
++        <key>foreground</key>
++        <string>#76828d</string>
++        <key>fontStyle</key>
++        <string>strikethrough</string>
++      </dict>
++    </dict>
++  </array>
++</dict>
++</plist>
+diff --git a/bat/generate.mjs b/bat/generate.mjs
+new file mode 100644
+index 0000000..8ef1254
+--- /dev/null
++++ b/bat/generate.mjs
+@@ -0,0 +1,88 @@
++#!/usr/bin/env node
++// Generate a bat / Sublime Text theme (bat/<id>.tmTheme) from the generated VS Code theme.
++//
++// bat uses Sublime syntaxes and TextMate-style scope selectors, which are the same idea
++// as VS Code's tokenColors, so the VS Code theme is the input here (make builds it first).
++//
++// Usage: node generate.mjs ../nvim/colors/<theme>.lua
++import fs from "node:fs";
++import path from "node:path";
++import crypto from "node:crypto";
++import { loadTheme, write, usage } from "../tools/lib.mjs";
++
++const HERE = path.dirname(new URL(import.meta.url).pathname);
++const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
++const hex6 = (c) => c.slice(0, 7); // tmTheme colors may carry alpha (#RRGGBBAA); keep both forms valid
++
++function dict(entries, indent) {
++  const pad = " ".repeat(indent);
++  return entries.map(([k, v]) => `${pad}<key>${esc(k)}</key>\n${pad}<string>${esc(v)}</string>`).join("\n");
++}
++
++function build(theme) {
++  const vs = JSON.parse(fs.readFileSync(path.join(HERE, "..", "vscode", `${theme.base}.json`), "utf8"));
++  const c = vs.colors;
++  const globalSettings = [
++    ["background", c["editor.background"]],
++    ["foreground", c["editor.foreground"]],
++    ["caret", c["editorCursor.foreground"]],
++    ["selection", c["editor.selectionBackground"]],
++    ["lineHighlight", c["editor.lineHighlightBackground"]],
++    ["invisibles", c["editorWhitespace.foreground"]],
++    ["gutter", c["editor.background"]],
++    ["gutterForeground", c["editorLineNumber.foreground"]],
++    ["findHighlight", c["editor.findMatchBackground"] || c["editor.selectionBackground"]],
++  ].filter(([, v]) => v);
++
++  const rules = [];
++  for (const t of vs.tokenColors) {
++    const scopes = Array.isArray(t.scope) ? t.scope : [t.scope];
++    const s = t.settings || {};
++    const entries = [];
++    if (s.foreground) entries.push(["foreground", hex6(s.foreground)]);
++    if (s.background) entries.push(["background", hex6(s.background)]);
++    entries.push(["fontStyle", s.fontStyle || ""]);
++    rules.push({ name: scopes[0], scope: scopes.join(", "), entries });
++  }
++
++  const uuid = crypto.createHash("sha1").update(`bat-${theme.base}`).digest("hex")
++    .replace(/^(.{8})(.{4})(.{4})(.{4})(.{12}).*$/, "$1-$2-$3-$4-$5");
++  const out = `<?xml version="1.0" encoding="UTF-8"?>
++<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
++<!-- ${theme.title}: bat / Sublime Text theme.
++     GENERATED from vscode/${theme.base}.json by bat/generate.mjs. Edit nvim/colors/${theme.base}.lua instead. -->
++<plist version="1.0">
++<dict>
++  <key>name</key>
++  <string>${esc(theme.title)}</string>
++  <key>uuid</key>
++  <string>${uuid}</string>
++  <key>settings</key>
++  <array>
++    <dict>
++      <key>settings</key>
++      <dict>
++${dict(globalSettings, 8)}
++      </dict>
++    </dict>
++${rules.map((r) => `    <dict>
++      <key>name</key>
++      <string>${esc(r.name)}</string>
++      <key>scope</key>
++      <string>${esc(r.scope)}</string>
++      <key>settings</key>
++      <dict>
++${dict(r.entries, 8)}
++      </dict>
++    </dict>`).join("\n")}
++  </array>
++</dict>
++</plist>
++`;
++  write(path.join(HERE, `${theme.base}.tmTheme`), out);
++  return rules.length;
++}
++
++const file = process.argv[2];
++if (!file) usage("usage: generate.mjs <nvim/colors/x.lua>");
++console.log(build(loadTheme(file)), "rules");

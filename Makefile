@@ -3,11 +3,11 @@
 #
 #   make            regenerate everything that is out of date
 #   make -B         force a full regeneration
-#   make vscode     just one tool (vim, vscode, zed, intellij, docs)
+#   make vscode     just one tool (vim, vscode, zed, intellij, bat, docs)
 #   make dist       regenerate and zip the repo
 #   make clean      delete generated files
 
-TOOLS := vim vscode zed intellij docs
+TOOLS := vim vscode zed intellij bat docs
 NAME  := $(notdir $(CURDIR))
 
 .PHONY: all $(TOOLS) clean dist help
@@ -15,6 +15,9 @@ all: $(TOOLS)
 
 $(TOOLS):
 	$(MAKE) -C $@
+
+# bat is derived from the generated VS Code theme
+bat: vscode
 
 clean:
 	@for d in $(TOOLS); do $(MAKE) -C $$d clean || exit 1; done

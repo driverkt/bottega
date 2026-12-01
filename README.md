@@ -52,7 +52,7 @@ bottega/
 ├── vscode/ zed/ intellij/                generated from nvim
 ├── docs/palette.svg                      the swatch image above, generated
 ├── Makefile, theme.json, tools/          build entry point, theme names, shared helpers
-└── bat/                                  not built yet (needs a .tmTheme)
+└── bat/bottega.tmTheme                   generated from vscode, see bat/README.md
 ```
 
 ## Building
